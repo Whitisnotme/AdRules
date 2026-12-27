@@ -1,7 +1,7 @@
 # Title: AdRules List
 # Homepage: https://github.com/Whitisnotme/AdRules
-# Update: 2026-12-27 22:58:21(GMT+8)
-# Total count: 384245
+# Update: 2026-12-28 04:17:06(GMT+8)
+# Total count: 384170
 # ------------------------------------------------------------
 
 domain-suffix,*-ad-sign.byteimg.com
@@ -3834,7 +3834,9 @@ domain-suffix,172769f118.com
 domain-suffix,17282.org
 domain-suffix,17324701.cfd
 domain-suffix,17324723.cfd
+domain-suffix,17324739.cfd
 domain-suffix,17324756.cfd
+domain-suffix,17324772.cfd
 domain-suffix,1733kty2413q3u8ue6qm9v4.cfd
 domain-suffix,1736js66.com
 domain-suffix,1745n.com
@@ -4767,6 +4769,7 @@ domain-suffix,2016.bkill.net
 domain-suffix,2016maillotnba.fr
 domain-suffix,2016presidentialdebateschedule.com
 domain-suffix,2017taichunglantern.com
+domain-suffix,20184jlkf.de
 domain-suffix,2018tainan.com
 domain-suffix,2019-coronavirus-tracker.com
 domain-suffix,2019-ncov-2020.com.preview.services
@@ -6108,6 +6111,7 @@ domain-suffix,3a3df91b05.com
 domain-suffix,3ab48a20-acaa-49ab-95cc-3eb16f1cda78-00-1a0l3yf6hw9aq.sisko.replit.dev
 domain-suffix,3ab82e3904.32afe01b57.com
 domain-suffix,3ac052f536.c7ea335d53.com
+domain-suffix,3acarwashdetailing.biz.id
 domain-suffix,3ad5iot.com
 domain-suffix,3adaf2p.3adaf27319f5e5f6f8d0d4ca21d27fbf2c305ebf.com
 domain-suffix,3ae52b08mbt3oxw4zh32q5-z5m.hop.clickbank.net
@@ -6981,7 +6985,6 @@ domain-suffix,4gram.com
 domain-suffix,4grqz7x6z3.com
 domain-suffix,4gt02nflm8.data.adobedc.net
 domain-suffix,4h83ylr5j4y44ehf7ytj6mtr.cfd
-domain-suffix,4h87y9pc59.com
 domain-suffix,4h9jxsx97z.com
 domain-suffix,4hf2saujov.com
 domain-suffix,4hfchest5kdnfnut.com
@@ -7379,7 +7382,6 @@ domain-suffix,54e724b9.org
 domain-suffix,54eqb1xnixcyzjz.rest
 domain-suffix,54igqsjd9.com
 domain-suffix,54kefu.net
-domain-suffix,54m.top
 domain-suffix,54r12iphbi.data.adobedc.net
 domain-suffix,55-trk-srv.com
 domain-suffix,55.2myip.com
@@ -10337,7 +10339,6 @@ domain-suffix,9txnu9rlmd.com
 domain-suffix,9ty1.com
 domain-suffix,9tzeie61jyjnqtt.cyou
 domain-suffix,9u4hi84rfghy9ybqhj.cfd
-domain-suffix,9ubzya.info
 domain-suffix,9uji2gf0sx.com
 domain-suffix,9uxf5vroji.data.adobedc.net
 domain-suffix,9uza7fi60e.com
@@ -15169,6 +15170,7 @@ domain-suffix,aagckqnaqikgv.website
 domain-suffix,aagemuwuyfhqz.site
 domain-suffix,aagm.link
 domain-suffix,aagmaal.day
+domain-suffix,aagofwi.com
 domain-suffix,aagor.com
 domain-suffix,aagphamnhhpnf.space
 domain-suffix,aagprboumamaz.space
@@ -16225,6 +16227,7 @@ domain-suffix,abreastebook.com
 domain-suffix,abreedhokan.com
 domain-suffix,abreidcokes.cfd
 domain-suffix,abretacidify.cfd
+domain-suffix,abricoreflown.com
 domain-suffix,abridalaffairboutique.com
 domain-suffix,abridgealgedo.com
 domain-suffix,abrightideacompany.com
@@ -16262,7 +16265,6 @@ domain-suffix,abs.estakles.lt
 domain-suffix,abs.firstvds.ru
 domain-suffix,abs.proxistore.com
 domain-suffix,absa.tt.omtrdc.net
-domain-suffix,absaaiinvest.net
 domain-suffix,absabank.d2.sc.omtrdc.net
 domain-suffix,absabank.sc.omtrdc.net
 domain-suffix,absabmarketing.com
@@ -16747,7 +16749,6 @@ domain-suffix,accountnotify.com
 domain-suffix,accountprotection.xyz
 domain-suffix,accounts-analyticsapp.paytm.com
 domain-suffix,accounts-cp85.webprestashop.com
-domain-suffix,accounts-google.site
 domain-suffix,accounts-meta-events.outsideonline.com
 domain-suffix,accounts.craigslist.org-securelogin.viewpostid8162-bmayeo-carsandtrucks.evamata.com
 domain-suffix,accounts.doubleclick.net
@@ -17669,7 +17670,6 @@ domain-suffix,ad-gbn.com
 domain-suffix,ad-generation.jp
 domain-suffix,ad-generator.net
 domain-suffix,ad-good.com
-domain-suffix,ad-groups.com
 domain-suffix,ad-growth-in.heytapmobile.com
 domain-suffix,ad-growth-ru.heytapmobile.com
 domain-suffix,ad-growth-sg.heytapmobile.com
@@ -19435,7 +19435,6 @@ domain-suffix,adat.vp7nap.hu
 domain-suffix,adat.zaol.hu
 domain-suffix,adating.link
 domain-suffix,adatrix.com
-domain-suffix,adawd.top
 domain-suffix,adayvquq.cn
 domain-suffix,adb-analytics.live-now.com
 domain-suffix,adb-secured.kijk.nl
@@ -22169,6 +22168,7 @@ domain-suffix,ads.ahds.ac.uk
 domain-suffix,ads.ahnlab.com
 domain-suffix,ads.aiir.net
 domain-suffix,ads.aitype.net
+domain-suffix,ads.akairan.com
 domain-suffix,ads.akaup.com
 domain-suffix,ads.aksam.com.tr
 domain-suffix,ads.al.com
@@ -27919,6 +27919,7 @@ domain-suffix,affil.hifimarket.cz
 domain-suffix,affil.hledejceny.cz
 domain-suffix,affil.hobbytec.cz
 domain-suffix,affil.jobsik.cz
+domain-suffix,affil.jp
 domain-suffix,affil.kralovstvi-tiande.cz
 domain-suffix,affil.lesgoodies.com
 domain-suffix,affil.litinove-nadobi.cz
@@ -28911,6 +28912,7 @@ domain-suffix,agnvbmaus.112.2o7.net
 domain-suffix,agnxomu.com
 domain-suffix,agnxvbmnjekvk.space
 domain-suffix,ago-alefpa.weebly.com
+domain-suffix,agoadgrbzfyjh.com
 domain-suffix,agoda-connect.vercel.app
 domain-suffix,agoda.co
 domain-suffix,agodn.crocs.fr
@@ -28934,6 +28936,7 @@ domain-suffix,agospopal.click
 domain-suffix,agossuoeach.com
 domain-suffix,agoutabinzuru.cfd
 domain-suffix,agowtayufyalh.online
+domain-suffix,agozaerysykhy.site
 domain-suffix,agpaving.com
 domain-suffix,agpbuid2d0.data.adobedc.net
 domain-suffix,agpensionandhealthservices.com.ssl.sc.omtrdc.net
@@ -29432,7 +29435,6 @@ domain-suffix,ailmalcf.curology.com
 domain-suffix,ailmalcf.withagency.com
 domain-suffix,ailmentdetermination.com
 domain-suffix,ailtuvhxtaxbc.com
-domain-suffix,ailukaiacademy.net
 domain-suffix,ailvgo.com
 domain-suffix,ailzgt.cyberport.at
 domain-suffix,aim-assist.de
@@ -29445,6 +29447,7 @@ domain-suffix,aimakarkie.com
 domain-suffix,aimarketing.one
 domain-suffix,aimatch.com
 domain-suffix,aimco.cos.com
+domain-suffix,aimdj.com
 domain-suffix,aimedads.com
 domain-suffix,aimerce.ai
 domain-suffix,aimg.fc2.com
@@ -30093,6 +30096,7 @@ domain-suffix,akercyprid.click
 domain-suffix,akf-whatsapp.com
 domain-suffix,akfacewq.eit.edu.au
 domain-suffix,akfajzkar.com
+domain-suffix,akfgjyqhlstbt.online
 domain-suffix,akftqsaedhfqt.space
 domain-suffix,akfvustajpz.in
 domain-suffix,akfzziowsd.in
@@ -31759,7 +31763,6 @@ domain-suffix,altimitry.com
 domain-suffix,altinshop.de
 domain-suffix,altior-capital.io
 domain-suffix,altiora-ai.net
-domain-suffix,altiorainvest.pro
 domain-suffix,altitradingltd.com
 domain-suffix,altitude-arena.com
 domain-suffix,altitude52.com
@@ -32277,7 +32280,6 @@ domain-suffix,americasballoon.net
 domain-suffix,americasbest.com.data.adobedc.net
 domain-suffix,americasbrandperformancesupport.hilton.com
 domain-suffix,americash.com
-domain-suffix,americastandard-us.com
 domain-suffix,americkedoplnky.cz
 domain-suffix,amerigaspropanelp.tt.omtrdc.net
 domain-suffix,amerikaovozi.com.data.adobedc.net
@@ -34270,7 +34272,6 @@ domain-suffix,analytics.aile-st.com
 domain-suffix,analytics.ailogik.net
 domain-suffix,analytics.aimonstr.com
 domain-suffix,analytics.aimour.ai
-domain-suffix,analytics.aimroas.com
 domain-suffix,analytics.aimxr.com
 domain-suffix,analytics.ain.empat.cloud
 domain-suffix,analytics.aiostreams.org
@@ -35903,7 +35904,6 @@ domain-suffix,analytics.cutanddry.com
 domain-suffix,analytics.cutetarots.com
 domain-suffix,analytics.cutroomarea.com
 domain-suffix,analytics.cvtisr.sk
-domain-suffix,analytics.cwf.info
 domain-suffix,analytics.cwkpartners.com
 domain-suffix,analytics.cybelabs.com
 domain-suffix,analytics.cyber-sour.com
@@ -44456,7 +44456,6 @@ domain-suffix,anvhe.natpat.com
 domain-suffix,anvietlong.com
 domain-suffix,anvikbiotech.com
 domain-suffix,anvilfunctions.com
-domain-suffix,anvilyieldcroft.digital
 domain-suffix,anvwwcwtnasco.website
 domain-suffix,anwagolf.com.ssl.sc.omtrdc.net
 domain-suffix,anwalt-sirrenberg.com
@@ -45156,7 +45155,6 @@ domain-suffix,api.6f0088725badd19291a5fa178ba5d2933f4aa537.com
 domain-suffix,api.76aca206c0e2134956dc03c144fe7ad2.com
 domain-suffix,api.82e9c19bff95aa1cacf70dda2c7d1a09e3236717.com
 domain-suffix,api.997ad.xyz
-domain-suffix,api.9hits.com
 domain-suffix,api.a-kasse-guiden.dk
 domain-suffix,api.abcdn.icu
 domain-suffix,api.abcsinsights.com
@@ -46858,6 +46856,7 @@ domain-suffix,apm.eu-west-1.aws.found.io
 domain-suffix,apm.qwant.com
 domain-suffix,apm.relationshipone.com
 domain-suffix,apm.sa-east-1.aws.found.io
+domain-suffix,apm.seabank.co.id
 domain-suffix,apm.sikayetvar.com
 domain-suffix,apm.thefrodo.com
 domain-suffix,apm.tnet.nl
@@ -47041,7 +47040,6 @@ domain-suffix,app-artifacts-1305923417.cos.ap-guangzhou.myqcloud.com
 domain-suffix,app-associates.com
 domain-suffix,app-atomic.co.com
 domain-suffix,app-authority.com
-domain-suffix,app-beefy.sbs
 domain-suffix,app-branch.yummybazaar-qa.com
 domain-suffix,app-brave.com
 domain-suffix,app-c.net
@@ -49404,7 +49402,6 @@ domain-suffix,argenta.be.ssl.sc.omtrdc.net
 domain-suffix,argenta.fr
 domain-suffix,argenteil.fr
 domain-suffix,argentinafirm.com
-domain-suffix,argentiscapora.pro
 domain-suffix,argentisnexus.digital
 domain-suffix,argilsmarsh.com
 domain-suffix,arglebebrush.qpon
@@ -50105,7 +50102,6 @@ domain-suffix,asdnow.xyz
 domain-suffix,asdpoi.com
 domain-suffix,asdpoliziamunicipalepa.it
 domain-suffix,asdseqcrshsoz.online
-domain-suffix,asdsocial.pt
 domain-suffix,asdtcogh.in
 domain-suffix,asdx55.com
 domain-suffix,asdyui16.cn
@@ -50476,7 +50472,6 @@ domain-suffix,asphalt8hack.com
 domain-suffix,asphaltlub.com
 domain-suffix,asphaltorcanet.com
 domain-suffix,aspirate.de
-domain-suffix,aspirationcoffeeslippery.com
 domain-suffix,aspirationlocksmithsupplant.com
 domain-suffix,aspirationprogrammecontains.com
 domain-suffix,aspire-covid19.com
@@ -50567,6 +50562,7 @@ domain-suffix,assets-widget-l3.flixcdn.com
 domain-suffix,assets.9gtb.com
 domain-suffix,assets.abbi.io
 domain-suffix,assets.aboutads.info
+domain-suffix,assets.adobe.com
 domain-suffix,assets.agoradoc.com.br
 domain-suffix,assets.ahmybid.net
 domain-suffix,assets.akvarieboden.net
@@ -50886,6 +50882,7 @@ domain-suffix,astrainvestissement.net
 domain-suffix,astrainwauf.com
 domain-suffix,astral.nicovideo.jp
 domain-suffix,astral.revelei.com
+domain-suffix,astralgsm.com
 domain-suffix,astralholistics.com
 domain-suffix,astralhustle.com
 domain-suffix,astrallullaby.com
@@ -51964,7 +51961,6 @@ domain-suffix,auk8slb.adsafeprotected.com
 domain-suffix,aukamoebae.cyou
 domain-suffix,aukana.jp
 domain-suffix,aukcja-5382538.cfd
-domain-suffix,aukcja-73956842.cfd
 domain-suffix,aukcja-741837452.cfd
 domain-suffix,aukcja-7542981.cfd
 domain-suffix,aukcja-781689541.cfd
@@ -52074,6 +52070,9 @@ domain-suffix,auronstexapp.com
 domain-suffix,aurora-care.com
 domain-suffix,aurora-cooked.netlify.app
 domain-suffix,aurora-d3.herokuapp.com
+domain-suffix,aurora-data-tracker-ivs.iv.shopee.com
+domain-suffix,aurora-data-tracker.credit.iv.shopee.vn
+domain-suffix,aurora-data-tracker.scredit.ph
 domain-suffix,aurora-nuinvest.net
 domain-suffix,aurora.donnacapri.com.br
 domain-suffix,aurora.garraecoracao.com.br
@@ -52566,7 +52565,6 @@ domain-suffix,avelu.de
 domain-suffix,avemariaas.vmrcommunications.com
 domain-suffix,aven9.com
 domain-suffix,avencio.de
-domain-suffix,avendrrwo.shop
 domain-suffix,avenes.at
 domain-suffix,avenexco.com
 domain-suffix,avenidacacatua.com
@@ -54299,6 +54297,7 @@ domain-suffix,backwayiridic.rest
 domain-suffix,baclieu24h.net
 domain-suffix,bacmordijy.net
 domain-suffix,baconbags.com
+domain-suffix,bacquetautopsy.rest
 domain-suffix,bacr.com.pk
 domain-suffix,bacsfa.sk
 domain-suffix,bacskateszov.hu
@@ -55219,6 +55218,7 @@ domain-suffix,banzai-games.fr
 domain-suffix,banzai-mobile.fr
 domain-suffix,banzai-promo.fr
 domain-suffix,banzaibonus.fr
+domain-suffix,banzaicasinos.fr
 domain-suffix,banzaifr.fr
 domain-suffix,banzaigames.fr
 domain-suffix,banzaiicasino.fr
@@ -56742,6 +56742,7 @@ domain-suffix,beartown.vadymklymenko.com
 domain-suffix,bearworldmagazine.com
 domain-suffix,beastbook.net
 domain-suffix,beastcelia.com
+domain-suffix,beasthabits.com
 domain-suffix,beasthacks.com
 domain-suffix,beastiemania.com
 domain-suffix,beastlyfluke.com
@@ -58159,7 +58160,6 @@ domain-suffix,betluna.fr
 domain-suffix,betlunacasino.fr
 domain-suffix,betlv.com
 domain-suffix,betmaan.fr
-domain-suffix,betmagik.com
 domain-suffix,betmatik.fr
 domain-suffix,betmen.fr
 domain-suffix,betmenaff.com
@@ -59429,6 +59429,7 @@ domain-suffix,bideo-endpoint.xyz
 domain-suffix,bideo-schnellvpn.com
 domain-suffix,bideo-schnellvpn.xyz
 domain-suffix,bideryprotyl.cfd
+domain-suffix,bidfall.com
 domain-suffix,bidfilter.com
 domain-suffix,bidfluence.com
 domain-suffix,bidfly.net
@@ -59870,7 +59871,6 @@ domain-suffix,bilonis.pl
 domain-suffix,bilozolaize.cfd
 domain-suffix,bilrex-bitcoin-7-2.com
 domain-suffix,bilrex.shop
-domain-suffix,bilrexbitcoin72.shop
 domain-suffix,bilsyndication.com
 domain-suffix,biltemadk.com
 domain-suffix,biltongmandala.com
@@ -60256,6 +60256,7 @@ domain-suffix,bitbrowse.oss-cn-hongkong.aliyuncs.com
 domain-suffix,bitbrowseri.net.cn
 domain-suffix,bitburg.adtech.fr
 domain-suffix,bitburg.adtech.us
+domain-suffix,bitbxyplzopdc.site
 domain-suffix,bitcasino365.b-cdn.net
 domain-suffix,bitcasinos.fr
 domain-suffix,bitcast-d.bitgravity.com
@@ -60472,7 +60473,6 @@ domain-suffix,bizamany.com
 domain-suffix,bizbavogra.com
 domain-suffix,bizbet.fr
 domain-suffix,bizbsqblmjmes.space
-domain-suffix,bizcox.net
 domain-suffix,bizeps.tntfitness.de
 domain-suffix,bizerba-dot-azure-projectfiles.uk.r.appspot.com
 domain-suffix,bizfilings.com.102.122.2o7.net
@@ -62284,6 +62284,7 @@ domain-suffix,bodiesgetup.com
 domain-suffix,bodilysubtractoversight.com
 domain-suffix,bodis.com
 domain-suffix,bodnerautoservice.com
+domain-suffix,bodockquacked.com
 domain-suffix,bodog.hu
 domain-suffix,bodogaffiliate.com.102.122.2o7.net
 domain-suffix,bodragproo.cfd
@@ -63102,6 +63103,7 @@ domain-suffix,bouncybowl.info
 domain-suffix,bouncycircle.biz
 domain-suffix,bouncyeffective.com
 domain-suffix,bouncyflame.com
+domain-suffix,bouncyhoney.mobi
 domain-suffix,bouncykayak.com
 domain-suffix,bouncymango.com
 domain-suffix,bouncyproperty.com
@@ -64001,7 +64003,6 @@ domain-suffix,bredproduction.112.2o7.net
 domain-suffix,bredsoy.com
 domain-suffix,bredyshopper.de
 domain-suffix,breechesbiddingratification.com
-domain-suffix,breechesclapbough.com
 domain-suffix,breedingdeferencetoffee.com
 domain-suffix,breedsmuteexams.com
 domain-suffix,breedssupposedlypoetry.com
@@ -64069,6 +64070,7 @@ domain-suffix,brennholzbredemeier.com
 domain-suffix,brennholzdirekt.com
 domain-suffix,brennholzedegmbh.de
 domain-suffix,brennholzescher.de
+domain-suffix,brennholzfriedrich.com
 domain-suffix,brennholzgarten.de
 domain-suffix,brennholzhartig.de
 domain-suffix,brennholzhaus.com
@@ -64319,6 +64321,7 @@ domain-suffix,brilllantdates.com
 domain-suffix,brilllantsdates.net
 domain-suffix,brilns.com
 domain-suffix,brimfulculti.cfd
+domain-suffix,brimoprod-cag-dynatrace.bri.co.id
 domain-suffix,brinedhowlsissei.qpon
 domain-suffix,bring-your-device.com
 domain-suffix,bringads.com
@@ -64574,6 +64577,7 @@ domain-suffix,brovnie.xyz
 domain-suffix,browbeatcaramelstole.com
 domain-suffix,browdway.com
 domain-suffix,broweb3s.site
+domain-suffix,browena.com
 domain-suffix,brown-cry.com
 domain-suffix,brownboxgroup.com
 domain-suffix,browndogmanor.com
@@ -65704,7 +65708,6 @@ domain-suffix,bunnyview.b-cdn.net
 domain-suffix,bunqsupport.fr
 domain-suffix,bunsbet.fr
 domain-suffix,bunth.net
-domain-suffix,buntnaturfamilie.com
 domain-suffix,buntsuplimb.com
 domain-suffix,bunxnl.com
 domain-suffix,bunyaclass.com
@@ -65807,7 +65810,6 @@ domain-suffix,burritos-hermanos.de
 domain-suffix,bursa.conxxx.pro
 domain-suffix,bursajudibola.com
 domain-suffix,bursdeejays.cfd
-domain-suffix,bursenixai.digital
 domain-suffix,burseragooier.qpon
 domain-suffix,burstbeacon.com
 domain-suffix,burstingfibrenitrogen.com
@@ -70006,7 +70008,6 @@ domain-suffix,casino-friday-roll.fr
 domain-suffix,casino-fridayroll.fr
 domain-suffix,casino-funbet.fr
 domain-suffix,casino-gamdom.fr
-domain-suffix,casino-gtbet.fr
 domain-suffix,casino-infinity-online-de.xyz
 domain-suffix,casino-instant-online.de
 domain-suffix,casino-kaza.com
@@ -70032,7 +70033,6 @@ domain-suffix,casino-thorfortune.fr
 domain-suffix,casino-touch.fr
 domain-suffix,casino-trino-online.de
 domain-suffix,casino-turbo-wins.fr
-domain-suffix,casino-wildzy.fr
 domain-suffix,casino-winner.fr
 domain-suffix,casino-x-now.ru
 domain-suffix,casino.betsson.com
@@ -70145,7 +70145,6 @@ domain-suffix,casinoinfinity-official.fr
 domain-suffix,casinoinfinity.link
 domain-suffix,casinoinfinityofficiel.fr
 domain-suffix,casinoinfinityy.fr
-domain-suffix,casinojasminslots.fr
 domain-suffix,casinojoka-fr.fr
 domain-suffix,casinojoka-france.fr
 domain-suffix,casinojournal.fr
@@ -70333,7 +70332,6 @@ domain-suffix,casinovivalspar.fr
 domain-suffix,casinowilddice.fr
 domain-suffix,casinowildsino.fr
 domain-suffix,casinowildsultanfrance.fr
-domain-suffix,casinowildzy.fr
 domain-suffix,casinowinaura.fr
 domain-suffix,casinowinbay.fr
 domain-suffix,casinowinbeatz.fr
@@ -71514,6 +71512,7 @@ domain-suffix,cdn.conservativestar.com
 domain-suffix,cdn.constafun.com
 domain-suffix,cdn.contalyze.com
 domain-suffix,cdn.cookielaw.org
+domain-suffix,cdn.coredelivr.com
 domain-suffix,cdn.corvidae.ai
 domain-suffix,cdn.counter.dev
 domain-suffix,cdn.cover-auto-style.ma
@@ -72490,6 +72489,7 @@ domain-suffix,celeritascdn.com
 domain-suffix,celeryisolatedproject.com
 domain-suffix,celerypets.com
 domain-suffix,celerystresser.com
+domain-suffix,celestepage.xyz
 domain-suffix,celesterium.com
 domain-suffix,celestia.es
 domain-suffix,celestia.fr
@@ -72769,7 +72769,6 @@ domain-suffix,cerquasas.it
 domain-suffix,cerrajerosos.com
 domain-suffix,cerrivvskghhs.space
 domain-suffix,cerrnjumycmez.site
-domain-suffix,cerrsse.click
 domain-suffix,cerrsse.help
 domain-suffix,certainacorn.com
 domain-suffix,certainbagel.com
@@ -73216,7 +73215,6 @@ domain-suffix,chaindoorman.com
 domain-suffix,chainedlowestmalice.com
 domain-suffix,chaingo.co.in
 domain-suffix,chainhub.digital
-domain-suffix,chainlink.website
 domain-suffix,chainonnoilage.shop
 domain-suffix,chainsforchange.com
 domain-suffix,chainstayornerypsstgeez.com
@@ -73343,7 +73341,6 @@ domain-suffix,chanle88.me
 domain-suffix,chanlemm.club
 domain-suffix,chanlemomo.click
 domain-suffix,chanlemomo.com
-domain-suffix,chanlemomo.net
 domain-suffix,chanlemomo.org
 domain-suffix,chanlemomo.vin
 domain-suffix,chanlemomo.xyz
@@ -74018,7 +74015,6 @@ domain-suffix,chihuoguo.me
 domain-suffix,chik.ru
 domain-suffix,chikayo-dsp.shinobi.jp
 domain-suffix,chikepod.com
-domain-suffix,chikraighotoops.com
 domain-suffix,child.sec.miui.com
 domain-suffix,childbirth44.top
 domain-suffix,childeducationalshop.com
@@ -74072,6 +74068,7 @@ domain-suffix,chimneylurdane.com
 domain-suffix,chimpanzee.designerdailyreport.com
 domain-suffix,chimpstatic.com
 domain-suffix,china-air.ru
+domain-suffix,china-alloy-technology.com
 domain-suffix,china-caa.org
 domain-suffix,china-hangyi.com
 domain-suffix,china-hifi-audio.com
@@ -75604,7 +75601,6 @@ domain-suffix,claudetradersolution.click
 domain-suffix,claudeus.com
 domain-suffix,claudfront.net
 domain-suffix,claudiagalliconcha.se
-domain-suffix,claudiayuriel.com
 domain-suffix,claudio.pkfinder.ch
 domain-suffix,claudio.treintastudios.com
 domain-suffix,clausing-advies.nl
@@ -76115,6 +76111,7 @@ domain-suffix,click.signaturemarket.co
 domain-suffix,click.silvercash.com
 domain-suffix,click.skyveraa.com
 domain-suffix,click.socialsecurityupdate.org
+domain-suffix,click.stat.hao.360.cn
 domain-suffix,click.sutra.co
 domain-suffix,click.tanx.com
 domain-suffix,click.tecdo-ec.com
@@ -77197,6 +77194,7 @@ domain-suffix,cloudnotifications.online
 domain-suffix,cloudpiko.com
 domain-suffix,cloudpush.iqiyi.com
 domain-suffix,cloudreferred.com
+domain-suffix,cloudroute.net
 domain-suffix,clouds.stapepeople.com
 domain-suffix,cloudscape84.net
 domain-suffix,cloudschuhesale.de
@@ -78401,7 +78399,6 @@ domain-suffix,codingskysail.com
 domain-suffix,codingunlocked.com
 domain-suffix,codingwithjustin.com
 domain-suffix,codlingechuca.com
-domain-suffix,codma97.lat
 domain-suffix,codnext.com
 domain-suffix,codon.vn
 domain-suffix,codsfocsle.cfd
@@ -78644,7 +78641,6 @@ domain-suffix,col.idealista.pt
 domain-suffix,col.rentalia.com
 domain-suffix,col.surfside.io
 domain-suffix,col.yaencontre.com
-domain-suffix,colacasino.fr
 domain-suffix,colad.au.willpowders.com
 domain-suffix,colafaultsruns.com
 domain-suffix,colamirus.com
@@ -80572,7 +80568,6 @@ domain-suffix,colliecrotin.com
 domain-suffix,colline-bondoux-fr.site
 domain-suffix,collinebondoux.biz
 domain-suffix,collineeoside.digital
-domain-suffix,collineplacangeai.click
 domain-suffix,collishop.be.ssl.sc.omtrdc.net
 domain-suffix,collisionlistener.com
 domain-suffix,collline.fr
@@ -81993,7 +81988,6 @@ domain-suffix,conseil.seicgland.ch
 domain-suffix,conseilcrypto.com
 domain-suffix,conseildentaire.fr
 domain-suffix,conseiletat.fr
-domain-suffix,conseiller-service-aide.online
 domain-suffix,conseils.dotbase.com
 domain-suffix,conseilsepargne.com
 domain-suffix,consens.conlabz.de
@@ -83365,7 +83359,6 @@ domain-suffix,corona-faq.info
 domain-suffix,corona-game.com
 domain-suffix,corona-gedichte.com
 domain-suffix,corona-geschichten.com
-domain-suffix,corona-info-tour.com
 domain-suffix,corona-infos.com
 domain-suffix,corona-kinkyu-action.com
 domain-suffix,corona-mietrecht.com
@@ -84161,7 +84154,6 @@ domain-suffix,counterscale.sqliteviewer.app
 domain-suffix,counterseite.de
 domain-suffix,counterserver.de
 domain-suffix,counterstation.de
-domain-suffix,counterstatistik.de
 domain-suffix,countersuspiciousdiverse.com
 domain-suffix,countertracker.com
 domain-suffix,countertrck.com
@@ -85312,7 +85304,6 @@ domain-suffix,craftrabatt.de
 domain-suffix,crafts-sewing.com
 domain-suffix,craftsman.com.d1.sc.omtrdc.net
 domain-suffix,craftsman.com.ssl.d1.sc.omtrdc.net
-domain-suffix,craftsmanplaintiffwits.com
 domain-suffix,craftsmanplus.com
 domain-suffix,craftsmanthin.com
 domain-suffix,craftstudiohub.com
@@ -86151,6 +86142,7 @@ domain-suffix,crownet.com
 domain-suffix,crowngold.fr
 domain-suffix,crownjewelzcasino.fr
 domain-suffix,crownmehair.com
+domain-suffix,crownpeak.com
 domain-suffix,crownplay-casiino.fr
 domain-suffix,crownplay-fr.fr
 domain-suffix,crownplay.fr
@@ -86310,7 +86302,6 @@ domain-suffix,cryjun.com
 domain-suffix,crykue.muckbootcompany.co.uk
 domain-suffix,cryndorwave.com
 domain-suffix,cryntoris-heliatech.com
-domain-suffix,cryntorishelia.click
 domain-suffix,cryo.socialblade.com
 domain-suffix,cryonicromero.com
 domain-suffix,cryoselarolla.com
@@ -91513,7 +91504,6 @@ domain-suffix,dagle.de
 domain-suffix,dagnar.com
 domain-suffix,dagobasaspasia.com
 domain-suffix,dagong.org
-domain-suffix,dagqufla.com
 domain-suffix,dagroupindia.com
 domain-suffix,daguogroup.com
 domain-suffix,dagwi.cn
@@ -91650,7 +91640,10 @@ domain-suffix,daktest01.wt-eu02.net
 domain-suffix,dal-business-26.hostwindsdns.com
 domain-suffix,dal9hkyfi0m0n.cloudfront.net
 domain-suffix,dalagacatty.com
+domain-suffix,dalahasdarivng.com
+domain-suffix,dalahnadrivngs.com
 domain-suffix,dalarmars.com
+domain-suffix,dalashasdriving.com
 domain-suffix,dalatahotelgroup.com.data.adobedc.net
 domain-suffix,dalecta.com
 domain-suffix,daledramaark.com
@@ -102121,7 +102114,6 @@ domain-suffix,dfgh.menjarpithaghor.com
 domain-suffix,dfghaqea.xyz
 domain-suffix,dfgjj.coffee-direct.co.uk
 domain-suffix,dfgpifa.com
-domain-suffix,dfgqklfgjeirjg.com
 domain-suffix,dfgthyjumyth.w3spaces.com
 domain-suffix,dfgtmtrack.df-advocacia.adv.br
 domain-suffix,dfgwer.com
@@ -102405,6 +102397,7 @@ domain-suffix,dhdservices.com.au
 domain-suffix,dheblxw.com
 domain-suffix,dheear.site
 domain-suffix,dherea.site
+domain-suffix,dheristarw.com
 domain-suffix,dhexdnikblnsk.website
 domain-suffix,dheyitpmyheck.space
 domain-suffix,dhfbm.auratenewyork.com
@@ -102549,7 +102542,6 @@ domain-suffix,di.ifolor.nl
 domain-suffix,di.ifolor.se
 domain-suffix,di.spreadmorelove.ch
 domain-suffix,di028lywwye7s.cloudfront.net
-domain-suffix,di19dnfeg.cfd
 domain-suffix,di2.zooplus.es
 domain-suffix,di2e2m1cmrtc9.cloudfront.net
 domain-suffix,di2xlfgjbl0v7.cloudfront.net
@@ -103305,6 +103297,7 @@ domain-suffix,dineseta.com
 domain-suffix,dinespendn.com
 domain-suffix,dinetannery.com
 domain-suffix,dineticageist.rest
+domain-suffix,dinfotechs.com
 domain-suffix,ding-talk.com.cn
 domain-suffix,ding.cxzudwk.com
 domain-suffix,ding7tian1.com
@@ -104319,7 +104312,6 @@ domain-suffix,dk.sc.omtrdc.net
 domain-suffix,dk.ssl.d1.sc.omtrdc.net
 domain-suffix,dk.ssl.d2.sc.omtrdc.net
 domain-suffix,dk.ssl.d3.sc.omtrdc.net
-domain-suffix,dk11863350763.activehosted.com
 domain-suffix,dk26281fk.sbs
 domain-suffix,dk45agakx3yfl.cloudfront.net
 domain-suffix,dk4w74mt6naf3.cloudfront.net
@@ -104736,7 +104728,6 @@ domain-suffix,dmakmaah.com
 domain-suffix,dmanalytics1.com
 domain-suffix,dmapp.youku.com
 domain-suffix,dmaprpdplyfgw.site
-domain-suffix,dmarket.pro
 domain-suffix,dmatica.it
 domain-suffix,dmbfiumbqqimg.space
 domain-suffix,dmbhl.breastimplantcancer.org
@@ -105507,7 +105498,6 @@ domain-suffix,domaincoarselimits.com
 domain-suffix,domaincolumn.com
 domain-suffix,domaincontrol.rottne.com
 domain-suffix,domaincounseling.com
-domain-suffix,domainct.com
 domain-suffix,domaine-creditane-pl.top
 domain-suffix,domaine-voyance.fr
 domain-suffix,domainforlite.com
@@ -105630,6 +105620,7 @@ domain-suffix,dones9.wixsite.com
 domain-suffix,donforama.fr
 domain-suffix,dong.aeimmmj.cn
 domain-suffix,dong247.com
+domain-suffix,dongaicmighauwa.net
 domain-suffix,dongfang-2026.oss-cn-hangzhou.aliyuncs.com
 domain-suffix,donghocotatan.com
 domain-suffix,donglogs.com
@@ -105745,7 +105736,6 @@ domain-suffix,dopattaoutcant.com
 domain-suffix,dope.autos
 domain-suffix,dopecontraction.com
 domain-suffix,dopeeesti.com
-domain-suffix,dopesale.store
 domain-suffix,dopesnownederland.com
 domain-suffix,dopesnowsuomi.com
 domain-suffix,dopesuomi.com
@@ -105958,7 +105948,6 @@ domain-suffix,douglas.be.data.adobedc.net
 domain-suffix,douglas.de.data.adobedc.net
 domain-suffix,douglas.it.data.adobedc.net
 domain-suffix,douglas.pl.data.adobedc.net
-domain-suffix,douglas.siiizeer-de.lat
 domain-suffix,douglasgmbh.tt.omtrdc.net
 domain-suffix,douglasjamestraining.com
 domain-suffix,dougllas.com
@@ -106137,6 +106126,7 @@ domain-suffix,downloadnow.us
 domain-suffix,downloadplayer.xyz
 domain-suffix,downloadprovider.me
 domain-suffix,downloadroot.com
+domain-suffix,downloads-whatsapp.com
 domain-suffix,downloads.advancedtech.com
 domain-suffix,downloads.coface.com
 domain-suffix,downloads.mcgladrey.com
@@ -106339,6 +106329,7 @@ domain-suffix,dprgvgcoztsvz.site
 domain-suffix,dpropomuvzmal.online
 domain-suffix,dprwd.adorama.com
 domain-suffix,dpsecuredinvestments.com
+domain-suffix,dpsentry.shopee.com
 domain-suffix,dpsjicvnvoziq.online
 domain-suffix,dpsq2uzakdgqz.cloudfront.net
 domain-suffix,dpst35vkvd2u3.cloudfront.net
@@ -106516,7 +106507,6 @@ domain-suffix,dragonib.com
 domain-suffix,dragonlace.net
 domain-suffix,dragonmoneyfr.fr
 domain-suffix,dragonmoneys.fr
-domain-suffix,dragonstory.gamelum.com
 domain-suffix,dragontamer.net
 domain-suffix,dragonvalehack.how2dll.info
 domain-suffix,dragscag.cyou
@@ -108210,7 +108200,6 @@ domain-suffix,duiba.com.cn
 domain-suffix,duier.top
 domain-suffix,duiionogen.com
 domain-suffix,duinearme.com
-domain-suffix,duinvest.com
 domain-suffix,duiwai.baidu.com
 domain-suffix,duiwcg72w56ze.cloudfront.net
 domain-suffix,dujgiq.trendhim.pl
@@ -108267,9 +108256,11 @@ domain-suffix,dummiesheired.com
 domain-suffix,dummyapi.online
 domain-suffix,dummycombustible.com
 domain-suffix,dummydisplayurl.com
+domain-suffix,dumousbodoni.click
 domain-suffix,dump.mewcdn.online
 domain-suffix,dump4barn.com
 domain-suffix,dumpalink.com
+domain-suffix,dumpledaskoifaience.cfd
 domain-suffix,dumplingbell.com
 domain-suffix,dumplingclubhousecompliments.com
 domain-suffix,dumppsychopath.com
@@ -108587,6 +108578,7 @@ domain-suffix,dwellhavenly.com
 domain-suffix,dwellingstraightforwardended.com
 domain-suffix,dwellivory.com
 domain-suffix,dwelllestcatch.com
+domain-suffix,dwellmesser.com
 domain-suffix,dwellserene.com
 domain-suffix,dwellvector.com
 domain-suffix,dwene4pgj0r33.cloudfront.net
@@ -109951,6 +109943,7 @@ domain-suffix,eaeaetoimoqkd.site
 domain-suffix,eaeasarra.com
 domain-suffix,eaeiacjiwsufg.site
 domain-suffix,eaetyfdjguduu.site
+domain-suffix,eafcjkqkixxmp.online
 domain-suffix,eafheomvxy.com
 domain-suffix,eafplbohfueml.space
 domain-suffix,eafro.kissdonttell.com
@@ -109996,6 +109989,7 @@ domain-suffix,eahxyvlt.com
 domain-suffix,eaienx.muoapeicp.top
 domain-suffix,eaieyslauyhdc.online
 domain-suffix,eailmq.lounge-b.co.kr
+domain-suffix,eaizcuiokxqxs.website
 domain-suffix,eajmeainaeeiq.site
 domain-suffix,eajzmygfeyoxg.online
 domain-suffix,eakaih.creditas.com
@@ -110723,7 +110717,6 @@ domain-suffix,ecibozbmucror.space
 domain-suffix,ecidatasettlement.e.epiqnotification.com
 domain-suffix,ecigareta.eu
 domain-suffix,ecijfaaiigcfddejaace.world
-domain-suffix,ecipo.life
 domain-suffix,ecircle-ag.com
 domain-suffix,ecirque.fr
 domain-suffix,ecishh.info
@@ -110993,7 +110986,6 @@ domain-suffix,eda5166fc646b8d0.pornfans.st
 domain-suffix,edaa.eu
 domain-suffix,edaa.sharethis.com
 domain-suffix,edaciousedaciousozgiggle.com
-domain-suffix,edaciousedacioussewcomfortless.com
 domain-suffix,edafz.hoka.com
 domain-suffix,edakqvqveiqxi.website
 domain-suffix,edalhf.mynamenecklacecanada.com
@@ -111369,6 +111361,7 @@ domain-suffix,edgenode-whatsapp.com
 domain-suffix,edgeone.app
 domain-suffix,edgepark.com.102.122.2o7.net
 domain-suffix,edgerabashed.cyou
+domain-suffix,edgeroom.gatotkaca-bcad.net
 domain-suffix,edgeshaplomabanns.cyou
 domain-suffix,edgestan.com
 domain-suffix,edgestar.com.ssl.sc.omtrdc.net
@@ -111624,6 +111617,7 @@ domain-suffix,ee.hit.gemius.pl
 domain-suffix,ee.hjem.elinn.no
 domain-suffix,ee.hl.cn
 domain-suffix,ee.impactextend.dk
+domain-suffix,ee.kobotoolbox.org
 domain-suffix,ee.nukido.net
 domain-suffix,ee.sc.omtrdc.net
 domain-suffix,ee.shixunwang.net
@@ -112216,7 +112210,6 @@ domain-suffix,eiadf.xyz
 domain-suffix,eiaojxolvjtfe.website
 domain-suffix,eibjggfihcjiiheeaach.world
 domain-suffix,eibxyijt.shop
-domain-suffix,eichekapivolt.digital
 domain-suffix,eichhholtzsale.com
 domain-suffix,eictgvbcfiyps.site
 domain-suffix,eicvww2dni.data.adobedc.net
@@ -112553,6 +112546,7 @@ domain-suffix,ekyqmiffifosj.space
 domain-suffix,ekzwoygfoevjf.online
 domain-suffix,ekzyqldtqnnth.online
 domain-suffix,el-dorado-jackpot.co.uk
+domain-suffix,el-mcs.com
 domain-suffix,el.quizlet.com
 domain-suffix,el.siglo.mx
 domain-suffix,el.williamhillcasino.com
@@ -112591,6 +112585,7 @@ domain-suffix,elastic-sync.xyz
 domain-suffix,elastic-telemetry.resurs.com
 domain-suffix,elasticad.net
 domain-suffix,elasticchange.com
+domain-suffix,elasticeffes.cam
 domain-suffix,elasticlay.pro
 domain-suffix,elastinfemale.qpon
 domain-suffix,elatedcamera.com
@@ -114889,6 +114884,7 @@ domain-suffix,enrolldi.glic.com
 domain-suffix,enrolwebserverside.enrolweb.com
 domain-suffix,enrootsevovae.rest
 domain-suffix,enrtx.com
+domain-suffix,enrtyciegeify.online
 domain-suffix,ens-edge.edge.nc0.co
 domain-suffix,ens.appenzellerzeitung.ch
 domain-suffix,ens.bote.ch
@@ -115104,6 +115100,7 @@ domain-suffix,enwombssighing.com
 domain-suffix,enwsztvggihng.online
 domain-suffix,enwvtbeuibhax.space
 domain-suffix,enwwlcrxi.com
+domain-suffix,enwwovehpitalchicot.cfd
 domain-suffix,eny0ip9j9k.data.adobedc.net
 domain-suffix,enyfwgga.meeramore.com
 domain-suffix,enylhpdbexguq.website
@@ -115270,7 +115267,6 @@ domain-suffix,epcyrval.com
 domain-suffix,epdigitaltsite.com
 domain-suffix,epdopebecj.data.adobedc.net
 domain-suffix,epdwater.com
-domain-suffix,epe-blog.com
 domain-suffix,epeage.fr
 domain-suffix,epeages.fr
 domain-suffix,epebuild.112.2o7.net
@@ -116233,7 +116229,6 @@ domain-suffix,espacesecure.fr
 domain-suffix,espacio351.com
 domain-suffix,espacodicas.com.br
 domain-suffix,espagnolfacile.fr
-domain-suffix,espanainteligenciaartificial.pro
 domain-suffix,espaniapizza.openapp.link
 domain-suffix,espanodeal.lat
 domain-suffix,espares01.wt-eu02.net
@@ -116594,6 +116589,7 @@ domain-suffix,etemis.com
 domain-suffix,eternal-love.net
 domain-suffix,eternal-station.jp
 domain-suffix,eternal.mobius-loop.net
+domain-suffix,eternalashensteel.shop
 domain-suffix,eternity-diamond.com
 domain-suffix,eternityadditionbanish.com
 domain-suffix,eternityconstructionrang.com
@@ -116769,6 +116765,7 @@ domain-suffix,etracker.noon.com
 domain-suffix,etracker.novicon.net
 domain-suffix,etracker.riess-gruppe.de
 domain-suffix,etracker.seoversiert.de
+domain-suffix,etracking.seabank.co.id
 domain-suffix,etrade-securities.com
 domain-suffix,etrader.co.il
 domain-suffix,etrader.kalahari.com
@@ -117194,6 +117191,7 @@ domain-suffix,euro.eurobdfashion.com
 domain-suffix,euro.stanleys1913.com
 domain-suffix,euro2024tickets.de
 domain-suffix,euro4ads.de
+domain-suffix,euroadnet.com
 domain-suffix,euroads.dk
 domain-suffix,euroasia-p.com
 domain-suffix,euroausili.it
@@ -117229,7 +117227,6 @@ domain-suffix,euronics-ps5.de.de
 domain-suffix,euronicsdeutschlandshop.de
 domain-suffix,euronicsserviceamazing.de
 domain-suffix,euronicsshoponline.de
-domain-suffix,euronova-ai.digital
 domain-suffix,europa-apotek.com
 domain-suffix,europa-med.com
 domain-suffix,europabestellung.nl
@@ -118712,7 +118709,6 @@ domain-suffix,exchangecash.de
 domain-suffix,exchangeclicksonline.com
 domain-suffix,exchangedattrue.ssl.sc.omtrdc.net
 domain-suffix,exchangediscreditmast.com
-domain-suffix,exchangeexpress.top
 domain-suffix,exchangemarket.fr
 domain-suffix,exchangenerate.com
 domain-suffix,exchangesage.com
@@ -119208,7 +119204,6 @@ domain-suffix,expressscripts.data.adobedc.net
 domain-suffix,expressscriptsholdin.tt.omtrdc.net
 domain-suffix,expressverified.ca.data.adobedc.net
 domain-suffix,expressvitale.fr
-domain-suffix,expresvpn.com.cn
 domain-suffix,expsoundboard.com
 domain-suffix,expsubmit.com
 domain-suffix,exptablets.com
@@ -120541,7 +120536,6 @@ domain-suffix,fanatics-intl.com.ssl.sc.omtrdc.net
 domain-suffix,fanatics.bet
 domain-suffix,fanatics.com.data.adobedc.net
 domain-suffix,fanaticscommerce.com.data.adobedc.net
-domain-suffix,fanatikbet257.com
 domain-suffix,fancierregula.com
 domain-suffix,fancifuidates.com
 domain-suffix,fancl.112.2o7.net
@@ -120692,7 +120686,6 @@ domain-suffix,faqirsgoliard.top
 domain-suffix,faqlikbid.com
 domain-suffix,faqmceatdamf.com
 domain-suffix,faqserv.com
-domain-suffix,faqspace.com
 domain-suffix,faqtjp.redley.com.br
 domain-suffix,far-great.com
 domain-suffix,far.dishalifestylebd.com
@@ -121247,7 +121240,6 @@ domain-suffix,fb88me.com
 domain-suffix,fb88sg.com
 domain-suffix,fb88viet.com
 domain-suffix,fb88you.com
-domain-suffix,fbai-system.pro
 domain-suffix,fbalc.bodology.co
 domain-suffix,fbapi-agt.queroevoluir.com.br
 domain-suffix,fbapi-ano-masc.queroevoluir.com.br
@@ -121408,7 +121400,6 @@ domain-suffix,fbzejskmlkqln.site
 domain-suffix,fbznfpsgoyztx.space
 domain-suffix,fc-feed.cdn.bcebos.com
 domain-suffix,fc-id.sensic.net
-domain-suffix,fc-moto-vip.com
 domain-suffix,fc-pflaumloch.de
 domain-suffix,fc-sst.ticket-onlineshop.com
 domain-suffix,fc.3dmgame.com
@@ -123127,7 +123118,6 @@ domain-suffix,filitrac.com
 domain-suffix,filkinagramota.shop
 domain-suffix,fill.rioverdepar.com.br
 domain-suffix,fillainjuria.cyou
-domain-suffix,fillbpi.com
 domain-suffix,fillesculet.cfd
 domain-suffix,filletfiguredconstrain.com
 domain-suffix,fillhr.xyz
@@ -123526,7 +123516,6 @@ domain-suffix,finance.stockwire.de
 domain-suffix,finance.tbllem.com
 domain-suffix,financebuzzs.com
 domain-suffix,financecryptoworld.com
-domain-suffix,financeeagle.pro
 domain-suffix,financefear.com
 domain-suffix,financegrab.com
 domain-suffix,financephantomai.com
@@ -123816,7 +123805,6 @@ domain-suffix,finkstudio.shop
 domain-suffix,finlab4-est8.sbs
 domain-suffix,finley.fecinc.com
 domain-suffix,finley.finleyusa.com
-domain-suffix,finlorepex-app.com
 domain-suffix,finmaxbo.com
 domain-suffix,finn.no.ssl.sc.omtrdc.net
 domain-suffix,finnacknearby.com
@@ -123826,10 +123814,8 @@ domain-suffix,finnhair.co.uk
 domain-suffix,finning.com.sc.omtrdc.net
 domain-suffix,finning.com.ssl.sc.omtrdc.net
 domain-suffix,finnocultural.com
-domain-suffix,finorimex.digital
 domain-suffix,finorix-gptsoftware.digital
 domain-suffix,finorixgptsolution.com
-domain-suffix,finorixgpttech.com
 domain-suffix,finosfin.com
 domain-suffix,finovesta-france.com
 domain-suffix,finpari.com
@@ -123857,7 +123843,6 @@ domain-suffix,finvoire.com
 domain-suffix,fiocchidiriso.com
 domain-suffix,fionamignon.com
 domain-suffix,fiord-coinmere.org
-domain-suffix,fiorecolvento.pro
 domain-suffix,fiorelach.top
 domain-suffix,fioressence.com
 domain-suffix,fiorewonyhade.online
@@ -123880,6 +123865,7 @@ domain-suffix,fipsta.ravensberger-matratzen.de
 domain-suffix,fipsta.urbanara.at
 domain-suffix,fipsta.urbanara.co.uk
 domain-suffix,fipsta.worldfitness.de
+domain-suffix,fipsubzone.rest
 domain-suffix,fiptbcdtxckde.online
 domain-suffix,fipzvgzprvamw.online
 domain-suffix,fiqaz.yourtmj.com
@@ -124234,7 +124220,6 @@ domain-suffix,fitibeats-ss.checkoutera.com
 domain-suffix,fitibeats-ss.offeroshop.com
 domain-suffix,fitiwelt.com
 domain-suffix,fitlivelywhup.com
-domain-suffix,fitluna.shop
 domain-suffix,fitlyhenwise.cyou
 domain-suffix,fitlyzincic.com
 domain-suffix,fitment47.com
@@ -124592,7 +124577,6 @@ domain-suffix,flammenfreude.de
 domain-suffix,flamssever.qpon
 domain-suffix,flamvido11.weebly.com
 domain-suffix,flankbondsmaggots.cfd
-domain-suffix,flapnoncommittal.com
 domain-suffix,flapoint.ru
 domain-suffix,flapperexhedra.rest
 domain-suffix,flappycasino.fr
@@ -124831,6 +124815,7 @@ domain-suffix,flintjames.com
 domain-suffix,flintproducebarbarian.com
 domain-suffix,flintrussiamarine.com
 domain-suffix,flintsaruke.rest
+domain-suffix,flintsoya.rest
 domain-suffix,flintstroysrooftop.cyou
 domain-suffix,flip-casino.fr
 domain-suffix,flipboxstudio.info
@@ -125675,7 +125660,6 @@ domain-suffix,fojt.com
 domain-suffix,fok9ekpcdnud.top
 domain-suffix,fokbrd.impo.ch
 domain-suffix,fokking.net
-domain-suffix,fokusfinanz.com
 domain-suffix,fokuslighting.com
 domain-suffix,folbwkw.com
 domain-suffix,folddared.com
@@ -126532,7 +126516,6 @@ domain-suffix,fotozimp.cfd
 domain-suffix,fotwupmfmlace.space
 domain-suffix,fouanalytics.com
 domain-suffix,foudebfbfvsom.space
-domain-suffix,foudrerendivoai.shop
 domain-suffix,fouettbrauna.com
 domain-suffix,fouledbonzery.com
 domain-suffix,foulfurnished.com
@@ -127302,6 +127285,7 @@ domain-suffix,frame.hosting
 domain-suffix,framebanana.com
 domain-suffix,framepills.com
 domain-suffix,frameplay.gg
+domain-suffix,framer.checkout-plan.com
 domain-suffix,framestighterauthorize.com
 domain-suffix,frameworknephew.com
 domain-suffix,fran.frvr.com
@@ -127383,7 +127367,6 @@ domain-suffix,frank-tillanceor.net
 domain-suffix,frank-tillanceor.online
 domain-suffix,frankcasino1.fr
 domain-suffix,frankcivic.com
-domain-suffix,frankdepositvale.shop
 domain-suffix,franke-kaufhaus.de
 domain-suffix,franke.com.data.adobedc.net
 domain-suffix,frankefahrrad.de
@@ -127698,7 +127681,6 @@ domain-suffix,freeit.me
 domain-suffix,freeitunes.cc
 domain-suffix,freeitunesforever.com
 domain-suffix,freekacoupons.com
-domain-suffix,freekarmakoins.com
 domain-suffix,freelanced.fr
 domain-suffix,freelandmedia.com
 domain-suffix,freelaptopreward.com
@@ -128023,7 +128005,6 @@ domain-suffix,frightenedworkout.com
 domain-suffix,frightenimpoliteoverstep.com
 domain-suffix,frighteningrelative.com
 domain-suffix,frightenoncoming.com
-domain-suffix,frightfulmascara.com
 domain-suffix,frightunix.cfd
 domain-suffix,frigid-speech.com
 domain-suffix,frigpixyish.com
@@ -128326,7 +128307,6 @@ domain-suffix,fscbwajiflaue.online
 domain-suffix,fscookie.penetrator.jp
 domain-suffix,fscout24.oewabox.at
 domain-suffix,fsd2.digital
-domain-suffix,fsdght.bond
 domain-suffix,fsdgtzn.bond
 domain-suffix,fsdgtzv.bond
 domain-suffix,fsdtm.com
@@ -128710,6 +128690,7 @@ domain-suffix,fulgentveinier.com
 domain-suffix,fulhamdui.com
 domain-suffix,fulhamsganoduscleche.qpon
 domain-suffix,fuliwang.cc
+domain-suffix,full-measure.org
 domain-suffix,full-movies-online.cba.pl
 domain-suffix,full-regular.com
 domain-suffix,full-schema.com
@@ -128806,7 +128787,6 @@ domain-suffix,functionalclam.com
 domain-suffix,functionalcover.com
 domain-suffix,functionalcrown.com
 domain-suffix,functionalfeather.com
-domain-suffix,functionalwalk.com
 domain-suffix,functions.raabkarcher.de
 domain-suffix,functionssubqueries.com
 domain-suffix,functor.online
@@ -130327,7 +130307,6 @@ domain-suffix,galop.leferacheval-saintcloud.com
 domain-suffix,galopelikeantelope.com
 domain-suffix,galotop1.com
 domain-suffix,galpcdlrs.com
-domain-suffix,galpedge.digital
 domain-suffix,galpenergiasa.data.adobedc.net
 domain-suffix,galrnswqwqlik.site
 domain-suffix,galrsv.centralar.com.br
@@ -131525,6 +131504,7 @@ domain-suffix,gdbosemsjufsa.space
 domain-suffix,gdby.com.cn
 domain-suffix,gdby9ttlh3.data.adobedc.net
 domain-suffix,gdc.indeed.com
+domain-suffix,gdcld.com
 domain-suffix,gddgjc.com
 domain-suffix,gddiatujmnsgi.website
 domain-suffix,gde-default.hit.gemius.pl
@@ -131543,7 +131523,6 @@ domain-suffix,gdeslon.ru
 domain-suffix,gdetr.hit.gemius.pl
 domain-suffix,gdeua.hit.gemius.pl
 domain-suffix,gdezflfz.modern-music.org
-domain-suffix,gdfgd.xyz
 domain-suffix,gdfhgdvno.com
 domain-suffix,gdfkrt.cartorionobrasil.com.br
 domain-suffix,gdflix.cc
@@ -131860,7 +131839,6 @@ domain-suffix,geminiomnigenerator.com
 domain-suffix,geminisailingzillion.com
 domain-suffix,geminisigns.co.za
 domain-suffix,geminiunix.click
-domain-suffix,geminixtrade-ai.com
 domain-suffix,gemius.hu
 domain-suffix,gemius.pl
 domain-suffix,gemlis.com
@@ -134272,6 +134250,7 @@ domain-suffix,gliallarkers.com
 domain-suffix,glic.actonsoftware.com
 domain-suffix,glic.data.adobedc.net
 domain-suffix,gliden64.com
+domain-suffix,gligoubsed.com
 domain-suffix,glijai.ten-navi.com
 domain-suffix,glimmercheeringshield.com
 domain-suffix,glimmersmugglingsullen.com
@@ -134366,6 +134345,7 @@ domain-suffix,global.accadis.com
 domain-suffix,global.cphi-china.cn
 domain-suffix,global.data.adobedc.net
 domain-suffix,global.ecs.arrow.com
+domain-suffix,global.faro.katulampa.gopay.sh
 domain-suffix,global.fia-china.com
 domain-suffix,global.gotoitcareer.study
 domain-suffix,global.kb.help
@@ -137020,6 +137000,9 @@ domain-suffix,gooyear.fr
 domain-suffix,goozngqdsg.com
 domain-suffix,gop1.co
 domain-suffix,gopaltea.co.in
+domain-suffix,gopay-merchant-raccoon.gojekapi.com
+domain-suffix,gopay-raccoon.gojekapi.com
+domain-suffix,gopay-web-raccoon.gojekapi.com
 domain-suffix,gopdflibsg.firebaseapp.com
 domain-suffix,gopeach.se
 domain-suffix,gopeebw.p7pcjz29wf84h3ukz.cyou
@@ -137405,6 +137388,7 @@ domain-suffix,gpcgolfplans.com
 domain-suffix,gpcjz.kotomi.com.au
 domain-suffix,gpcrn.com
 domain-suffix,gpegidmhiofd.in
+domain-suffix,gpetbdcawqx.com
 domain-suffix,gpfihqkvbcifz.space
 domain-suffix,gpfol.rootsbyga.com
 domain-suffix,gpfrmhkgcruue.online
@@ -137465,7 +137449,6 @@ domain-suffix,gpslocatorphone.com
 domain-suffix,gpsqnl.delsey.com
 domain-suffix,gpstctx.com
 domain-suffix,gpstracker.site
-domain-suffix,gpt-3vadipex.com
 domain-suffix,gpt-ai.tips
 domain-suffix,gpt-goolge.com.cn
 domain-suffix,gpt-protocol.pro
@@ -137476,8 +137459,6 @@ domain-suffix,gpt4free.org
 domain-suffix,gptcusnrxxawp.site
 domain-suffix,gptgmtrevgszw.space
 domain-suffix,gptsb.thrivecausemetics.com
-domain-suffix,gpttrade.digital
-domain-suffix,gpttradenex.click
 domain-suffix,gptverification.com
 domain-suffix,gpu2rbzpe.com
 domain-suffix,gpufps.com
@@ -146511,7 +146492,6 @@ domain-suffix,guohead.com
 domain-suffix,guohexinxiang.com
 domain-suffix,guoiriawxkaew.website
 domain-suffix,guomob.com
-domain-suffix,guon222.xyz
 domain-suffix,guoshipartners.com
 domain-suffix,guppiesbizonal.cfd
 domain-suffix,guppiessunyietucuna.cyou
@@ -147030,7 +147010,6 @@ domain-suffix,gymplaza.net
 domain-suffix,gymsharkbutikkoslo.com
 domain-suffix,gymsharkfrance.fr
 domain-suffix,gymsharkslovenijaeu.com
-domain-suffix,gymsharkstorejapan.net
 domain-suffix,gyoeklehxwiuu.space
 domain-suffix,gyoqnunyfy.com
 domain-suffix,gyoqtcogunavk.site
@@ -147676,7 +147655,6 @@ domain-suffix,halagifts.com
 domain-suffix,halal-place.com
 domain-suffix,halal.ad
 domain-suffix,halalasardeb.com
-domain-suffix,halaltrade-ai.com
 domain-suffix,halberdosiery.com
 domain-suffix,halberdrandall.qpon
 domain-suffix,halcyoncanyon.com
@@ -148111,7 +148089,6 @@ domain-suffix,hardtopupgully.com
 domain-suffix,hardware.pagecount.com
 domain-suffix,hardwareresouces.com
 domain-suffix,hardwaretoolzone.de
-domain-suffix,hardwarewelt.com
 domain-suffix,hardwarewerkzeugshop.com
 domain-suffix,hardworkingflamingstraighten.com
 domain-suffix,hardyforges.com
@@ -148194,7 +148171,6 @@ domain-suffix,harshita-india.com
 domain-suffix,harshobjective.pro
 domain-suffix,harshplant.com
 domain-suffix,harshwhispers.com
-domain-suffix,hartacapitalode.digital
 domain-suffix,hartamann.fr
 domain-suffix,hartattenuate.com
 domain-suffix,hartenfucoids.shop
@@ -148323,7 +148299,6 @@ domain-suffix,hashnest.com
 domain-suffix,hashtagsroom.com
 domain-suffix,hashtechlimited.com
 domain-suffix,hashtloftman.com
-domain-suffix,hashvault.pro
 domain-suffix,hashzone.io
 domain-suffix,hasianna.com
 domain-suffix,hasib.passionpicks.com.bd
@@ -149146,6 +149121,7 @@ domain-suffix,healthykids-food.com
 domain-suffix,healthylark.biz
 domain-suffix,healthylark.info
 domain-suffix,healthyman.info
+domain-suffix,healthyoyster.pro
 domain-suffix,healthypapaya.pro
 domain-suffix,healthytristate.org
 domain-suffix,healtyproductbest.review
@@ -150653,6 +150629,7 @@ domain-suffix,hijab.decentattire.com
 domain-suffix,hijack.baidu.com
 domain-suffix,hijbogiaodgil.space
 domain-suffix,hijfousaqbrzk.space
+domain-suffix,hijrafarrow.click
 domain-suffix,hijsygqtfujms.site
 domain-suffix,hijxfm.gaspedaal.nl
 domain-suffix,hijzfq.bman.ro
@@ -150926,6 +150903,7 @@ domain-suffix,hitachivantara.com.sc.omtrdc.net
 domain-suffix,hitachivantara.com.ssl.sc.omtrdc.net
 domain-suffix,hitadsmedia.com
 domain-suffix,hitapps.com
+domain-suffix,hitbet295.com
 domain-suffix,hitbip.com
 domain-suffix,hitboom.net
 domain-suffix,hitbox.com
@@ -151954,7 +151932,6 @@ domain-suffix,hollandwinly.cyou
 domain-suffix,hollerbudge.com
 domain-suffix,hollg8023.745c.cn
 domain-suffix,hollingworld.web.app
-domain-suffix,hollister-abercrombiefitch.fr
 domain-suffix,hollister.com.de
 domain-suffix,hollisterco.ca.ssl.sc.omtrdc.net
 domain-suffix,hollisterco.com.d1.sc.omtrdc.net
@@ -152215,6 +152192,7 @@ domain-suffix,honestywildlife.com
 domain-suffix,honey-date4u.life
 domain-suffix,honey.io
 domain-suffix,honey.shadfood.bd
+domain-suffix,honeybadger.io
 domain-suffix,honeybulb.com
 domain-suffix,honeyburn.za.com
 domain-suffix,honeybutterbliss.com
@@ -152565,7 +152543,6 @@ domain-suffix,hostels.com.ssl.d2.sc.omtrdc.net
 domain-suffix,hostelworld.com.ssl.d2.sc.omtrdc.net
 domain-suffix,hosterapisstite.cfd
 domain-suffix,hosterloving.blog
-domain-suffix,hostessdeeply.com
 domain-suffix,hostfleek.com
 domain-suffix,hostfree.pw
 domain-suffix,hostg.xyz
@@ -152655,7 +152632,6 @@ domain-suffix,hotdate.co.il
 domain-suffix,hotdeals360.com
 domain-suffix,hotdebrid.com
 domain-suffix,hotdesertknights.fr
-domain-suffix,hotdydx.com
 domain-suffix,hotegotisticalturbulent.com
 domain-suffix,hotel-am-herrenhaeuser-garten.de
 domain-suffix,hotel-direct.rest
@@ -153154,7 +153130,6 @@ domain-suffix,hranhvekcawxb.online
 domain-suffix,hraovo.lezalez.com
 domain-suffix,hrawfoyklhfmg.website
 domain-suffix,hrb1tng0.com
-domain-suffix,hrbcits17u.com
 domain-suffix,hrbitov.viessmann.cz
 domain-suffix,hrblock.com.d1.sc.omtrdc.net
 domain-suffix,hrblock.com.data.adobedc.net
@@ -153506,6 +153481,7 @@ domain-suffix,htsgbedokp.data.adobedc.net
 domain-suffix,htsqbw.com
 domain-suffix,httjs.davidscookies.com
 domain-suffix,httkamr.shop
+domain-suffix,http-8868.com
 domain-suffix,http-icloud.com
 domain-suffix,http-inputs-notion.splunkcloud.com
 domain-suffix,http-intake.logs.datadoghq.com
@@ -154839,7 +154815,6 @@ domain-suffix,i-lookup.com
 domain-suffix,i-mar.com
 domain-suffix,i-mobi.pl
 domain-suffix,i-mobile.co.jp
-domain-suffix,i-n.sgsnssdk.com
 domain-suffix,i-ready.curriculumassociates.com
 domain-suffix,i-reklama.sk
 domain-suffix,i-rent.net
@@ -154973,7 +154948,6 @@ domain-suffix,i.rugiet.com
 domain-suffix,i.sandbox.love
 domain-suffix,i.scriptovore.com
 domain-suffix,i.seznam.cz
-domain-suffix,i.sgsnssdk.com
 domain-suffix,i.sharkninja.com
 domain-suffix,i.shelf.im
 domain-suffix,i.singular.net
@@ -158366,8 +158340,6 @@ domain-suffix,immediatelyfast.com
 domain-suffix,immediateproair.co
 domain-suffix,immediateproair.com
 domain-suffix,immediatetradepro.com
-domain-suffix,immediatev10.pro
-domain-suffix,immediatevaltosolution.com
 domain-suffix,immediatexgenai.net
 domain-suffix,immense-user.com
 domain-suffix,immensehoney.com
@@ -158852,6 +158824,7 @@ domain-suffix,inappi.co
 domain-suffix,inappi.me
 domain-suffix,inapps.af-sdk.com
 domain-suffix,inapps.appsflyer.com
+domain-suffix,inaragage.com
 domain-suffix,inargpreal.casa
 domain-suffix,inarkmobilesmissary.qpon
 domain-suffix,inarmsembowed.click
@@ -158890,6 +158863,7 @@ domain-suffix,inc.hopeoficial.com.br
 domain-suffix,inc.patbo.com
 domain-suffix,incampconchiedining.cyou
 domain-suffix,incapacity75.top
+domain-suffix,incarnadine-viperine.shop
 domain-suffix,incarnatepicturesque.com
 domain-suffix,incarscioc.casa
 domain-suffix,incasesskying.com
@@ -159167,6 +159141,7 @@ domain-suffix,indoxxi.in
 domain-suffix,indoxxi.to
 domain-suffix,indralinke.casa
 domain-suffix,indratankman.com
+domain-suffix,indrive-api.exponea.com
 domain-suffix,indrive.global
 domain-suffix,indrive.group
 domain-suffix,indrive.team
@@ -160038,6 +160013,7 @@ domain-suffix,info.mobmed.com
 domain-suffix,info.moffittldc.bump-enabling-research.org
 domain-suffix,info.moneycontrol.network18online.com
 domain-suffix,info.monsooninc.com
+domain-suffix,info.moodle.com
 domain-suffix,info.moreland.edu
 domain-suffix,info.morganfranklin.com
 domain-suffix,info.mosaicnetworx.com
@@ -161585,7 +161561,6 @@ domain-suffix,instant-stresser.com
 domain-suffix,instant-to-view.com
 domain-suffix,instant2.fr
 domain-suffix,instant7xdio-ai.net
-domain-suffix,instantakpro2x.shop
 domain-suffix,instantanecasino.fr
 domain-suffix,instantbannercreator.com
 domain-suffix,instantcas1no.fr
@@ -162226,7 +162201,6 @@ domain-suffix,investors.com.ssl.d1.sc.omtrdc.net
 domain-suffix,investors.firmenich.com
 domain-suffix,investorsbusinessdai.tt.omtrdc.net
 domain-suffix,investorsgroup.com.ssl.sc.omtrdc.net
-domain-suffix,investque.digital
 domain-suffix,investrends.ch
 domain-suffix,investridge-ai-au.net
 domain-suffix,investrizesolutions.com
@@ -162423,7 +162397,6 @@ domain-suffix,iojpwiynonzxj.online
 domain-suffix,iojyjc.kang.es
 domain-suffix,iokaine-ogoszenie235526562.top
 domain-suffix,iokaine-ogoszenie2356737.top
-domain-suffix,iokaine-ogoszenie83256736.sbs
 domain-suffix,iokd9.top
 domain-suffix,iokhsx.unionmonthly.jp
 domain-suffix,iol.io
@@ -162682,7 +162655,6 @@ domain-suffix,ipltineine.com
 domain-suffix,ipm-provider.ff.avast.com
 domain-suffix,ipm.adblockplus.dev
 domain-suffix,ipm.atm.youku.com
-domain-suffix,ipmagix.click
 domain-suffix,ipmcdn.avast.com
 domain-suffix,ipmeta.io
 domain-suffix,ipmolrez.ems-dolorclast.com
@@ -163555,7 +163527,6 @@ domain-suffix,itesco.cz.data.adobedc.net
 domain-suffix,itespurrom.com
 domain-suffix,itewid.topp-kreativ.de
 domain-suffix,itfarm.com
-domain-suffix,itfinquant.click
 domain-suffix,itfkmn.terez.com
 domain-suffix,itfzdccitusng.space
 domain-suffix,itfzjvpvyclgu.space
@@ -163806,6 +163777,8 @@ domain-suffix,iuzcml.vinicum.com
 domain-suffix,iuzeyszmapeax.space
 domain-suffix,iuzuz.quickflick.com
 domain-suffix,iuzvusqotkhad.online
+domain-suffix,iv-datatracker.spx.shopee.cn
+domain-suffix,iv-datatracker.spx.shopee.com.br
 domain-suffix,iv-datatracker.spx.shopee.sg
 domain-suffix,iv.doubleclick.net
 domain-suffix,iv.hautboyhellen.com
@@ -164746,7 +164719,6 @@ domain-suffix,jarhormecouxio.cyou
 domain-suffix,jarinasfermatapates.cfd
 domain-suffix,jaroofietsen.mehedihasanantor.com
 domain-suffix,jaropmsrjnff.com
-domain-suffix,jaroprosivo.shop
 domain-suffix,jarretelvankortrijk.be
 domain-suffix,jarsneakymoisture.com
 domain-suffix,jarsquatter.com
@@ -164786,7 +164758,6 @@ domain-suffix,jasonkrasavage.com
 domain-suffix,jasper-lilac-van.glitch.me
 domain-suffix,jasperrcorporation.com
 domain-suffix,jaspersfamilia.cyou
-domain-suffix,jaspervaultstead.com
 domain-suffix,jastafake.info
 domain-suffix,jastro-covid19.net
 domain-suffix,jasu8.com
@@ -165093,6 +165064,7 @@ domain-suffix,jcdvrri5e0.data.adobedc.net
 domain-suffix,jcdwjcetiikar.website
 domain-suffix,jcerkxhxoshts.space
 domain-suffix,jcfeniizigntw.space
+domain-suffix,jcfxfsa.shop
 domain-suffix,jcgdhqusv.com
 domain-suffix,jcgklkxkrltcy.store
 domain-suffix,jcgqxfpckqbxyh.com
@@ -166080,7 +166052,6 @@ domain-suffix,jini.eminaobjects.com
 domain-suffix,jink.de
 domain-suffix,jinkads.com
 domain-suffix,jinkads.de
-domain-suffix,jinkaicheng.cfd
 domain-suffix,jinlongjs.com
 domain-suffix,jinmai.vip
 domain-suffix,jinmao-zhijia.com
@@ -166131,6 +166102,7 @@ domain-suffix,jiswpgqjpegnp.online
 domain-suffix,jisz9e.cn
 domain-suffix,jitanvlw.com
 domain-suffix,jitmj4.122.2o7.net
+domain-suffix,jitoad.com
 domain-suffix,jitqwooztonj.in
 domain-suffix,jitrivppyz.in
 domain-suffix,jitrocandler.com
@@ -166960,7 +166932,6 @@ domain-suffix,jonasblsake.com
 domain-suffix,jonasfrozepyjamas.com
 domain-suffix,jonasi.homes
 domain-suffix,jonasmarkel.com
-domain-suffix,jonass.ir
 domain-suffix,jonath.co.uk
 domain-suffix,jonathanelsteinlaw.com
 domain-suffix,jonathanhaehn.com
@@ -169295,7 +169266,6 @@ domain-suffix,kaizennj.com
 domain-suffix,kaizenplatform.net
 domain-suffix,kajeputhorn.com
 domain-suffix,kajeputlimo.com
-domain-suffix,kajh.top
 domain-suffix,kajicam.com
 domain-suffix,kajingametrix.de
 domain-suffix,kajt24.pl
@@ -169582,10 +169552,8 @@ domain-suffix,kapi.dev
 domain-suffix,kapistron-ai.com
 domain-suffix,kapitaalkern.com
 domain-suffix,kapitalcheck.de
-domain-suffix,kapitalkiapp.shop
 domain-suffix,kapitalrus.ru
 domain-suffix,kapitarynvexonai.com
-domain-suffix,kapitvextrade.com
 domain-suffix,kaplanindex.com
 domain-suffix,kaplanlawpractice.com
 domain-suffix,kaplay.com
@@ -169680,7 +169648,6 @@ domain-suffix,karxklgspgv.com
 domain-suffix,kas.sleepypiglet.co.uk
 domain-suffix,kas6mjgmxhn5.com
 domain-suffix,kasami.shop
-domain-suffix,kasanka.pl
 domain-suffix,kasaragodproperties.com
 domain-suffix,kasbcom.com
 domain-suffix,kascb.jamsworld.com
@@ -171044,7 +171011,6 @@ domain-suffix,kiki-rireetchansons-fr-cddc.at-o.net
 domain-suffix,kiki.rireetchansons.fr
 domain-suffix,kiki18.com
 domain-suffix,kikibobo.com
-domain-suffix,kikibt8.xyz
 domain-suffix,kikoe.aisei.co.jp
 domain-suffix,kikofrance.fr
 domain-suffix,kikon-link.com
@@ -172007,6 +171973,7 @@ domain-suffix,kmoogkcap.in
 domain-suffix,kmotorrad.de
 domain-suffix,kmoxtvkjuxbgt.space
 domain-suffix,kmpiframe.keepmeposted.com.mt
+domain-suffix,kmpjtflbgdgec.online
 domain-suffix,kmpkb.bezosacademy.org
 domain-suffix,kmpl.rnqxp.cn
 domain-suffix,kmppuccaxcxyz.website
@@ -173072,6 +173039,7 @@ domain-suffix,krl75trpty.data.adobedc.net
 domain-suffix,krlfhtfpxlxpc.website
 domain-suffix,krlia.diodedynamics.com
 domain-suffix,krlolheb.com
+domain-suffix,krmallk-tv.com
 domain-suffix,krmnk.com
 domain-suffix,krmts.zero28customs.com
 domain-suffix,krmxearc1.com
@@ -173174,6 +173142,7 @@ domain-suffix,ks96.vip
 domain-suffix,ksa8888.com
 domain-suffix,ksadrewrty.com
 domain-suffix,ksamarketing.sedgwick.com
+domain-suffix,ksapiv2.com
 domain-suffix,ksartenaboch67.site
 domain-suffix,ksartenaboch97.site
 domain-suffix,ksaxpnen.furni.io
@@ -173776,6 +173745,7 @@ domain-suffix,kvno4qgv8n.com
 domain-suffix,kvnygdvpnbflo.website
 domain-suffix,kvolo.sokolovelaw.com
 domain-suffix,kvomsq.packoplock.se
+domain-suffix,kvoochxdauuvs.space
 domain-suffix,kvop.top
 domain-suffix,kvop8mlpon.data.adobedc.net
 domain-suffix,kvoqd.madeincookware.co.uk
@@ -175529,7 +175499,6 @@ domain-suffix,lavadigital.vn
 domain-suffix,lavamedia.vn
 domain-suffix,lavanetwork.net
 domain-suffix,lavaorganic.com
-domain-suffix,lavatorydownybasket.com
 domain-suffix,lavatoryhitschoolmaster.com
 domain-suffix,lavatoryyourself.com
 domain-suffix,lavazza.d3.sc.omtrdc.net
@@ -177312,6 +177281,7 @@ domain-suffix,lfrmicgsriuuk.online
 domain-suffix,lfrrnpnwaynos.online
 domain-suffix,lfsgc.leukaemia.org.au
 domain-suffix,lfslvxavojqpd.website
+domain-suffix,lfsph.com
 domain-suffix,lfstmedia.com
 domain-suffix,lftce.clearstem.com
 domain-suffix,lftqch650apz.com
@@ -187464,7 +187434,6 @@ domain-suffix,loansales.cbre.com
 domain-suffix,loansfield.com
 domain-suffix,loantrck.com
 domain-suffix,loatherwhuff.com
-domain-suffix,loatheskeletonethic.com
 domain-suffix,loathesparkledisperse.com
 domain-suffix,loazma.trendhim.nl
 domain-suffix,loazuptaice.net
@@ -188437,7 +188406,6 @@ domain-suffix,log.seel.com
 domain-suffix,log.services.video.ibm.com
 domain-suffix,log.sfanytime.com
 domain-suffix,log.sggp.org.vn
-domain-suffix,log.sgsnssdk.com
 domain-suffix,log.sharemusic5.com
 domain-suffix,log.shopfully.cloud
 domain-suffix,log.shopfully.tech
@@ -189844,7 +189812,6 @@ domain-suffix,lostdidest.com
 domain-suffix,lostgenerator.com
 domain-suffix,lostinfuture.com
 domain-suffix,lostitfindhere.com
-domain-suffix,lostons.com
 domain-suffix,lostwaxlab.com
 domain-suffix,losu.112.2o7.net
 domain-suffix,lot.love-linkage.com
@@ -189928,7 +189895,6 @@ domain-suffix,louderarupa.cfd
 domain-suffix,loudestgist.com
 domain-suffix,loudlunch.com
 domain-suffix,loufqcdqtyemt.com
-domain-suffix,lougchannpstyle.com
 domain-suffix,loughstrenailoory.cyou
 domain-suffix,lougrephoule.xyz
 domain-suffix,louieconurus.com
@@ -190006,6 +189972,7 @@ domain-suffix,lovee-idol.tokyo
 domain-suffix,loveeveryday.brighterkind.com
 domain-suffix,loveflirt-haven.com
 domain-suffix,lovegg.club
+domain-suffix,loveideaet.click
 domain-suffix,loveisfreedomstore.com
 domain-suffix,loveju.net
 domain-suffix,loveknitzab.click
@@ -190773,6 +190740,7 @@ domain-suffix,lstat.youku.com
 domain-suffix,lstay.com
 domain-suffix,lstgddss.com
 domain-suffix,lstigc.luisaspagnoli.it
+domain-suffix,lstimpwitezqs.site
 domain-suffix,lstk3.lohnsteuer-kompakt.de
 domain-suffix,lsupumrollw.com
 domain-suffix,lsuqyh.mechanicstoolswarehouse.com
@@ -190875,6 +190843,7 @@ domain-suffix,ltobetcity.com
 domain-suffix,ltoportal.me
 domain-suffix,ltowbcoyjcmsd.site
 domain-suffix,ltp96v3f1o77fn.cfd
+domain-suffix,ltpaoglycxgbi.space
 domain-suffix,ltqaxdvnr.homes
 domain-suffix,ltqpej.vidaxl.ie
 domain-suffix,ltqren.beamer-discount.de
@@ -191179,7 +191148,6 @@ domain-suffix,luckywinscasino.fr
 domain-suffix,luckyy8.fr
 domain-suffix,lucrant-ai-it.com
 domain-suffix,lucrativeefficientabroad.com
-domain-suffix,lucren-ai-solution.com
 domain-suffix,lucrevante.net
 domain-suffix,lucrinearraign.com
 domain-suffix,lucrocasino.fr
@@ -191808,7 +191776,6 @@ domain-suffix,lxcdn.dl.files.xiaomi.net
 domain-suffix,lxckra.lottemart.com
 domain-suffix,lxcqxkdcierdd.online
 domain-suffix,lxdjujrwkorbm.space
-domain-suffix,lxdo.top
 domain-suffix,lxdwht.com
 domain-suffix,lxfhnwcjswmts.site
 domain-suffix,lxfhwenj.vetnordic.com
@@ -193578,7 +193545,6 @@ domain-suffix,makutacampion.com
 domain-suffix,malabargoldpvtltd.data.adobedc.net
 domain-suffix,malabs.com
 domain-suffix,malaccastraitdaily.com
-domain-suffix,malafaia7.cfd
 domain-suffix,malagaenlamesa.com.ssl.sc.omtrdc.net
 domain-suffix,malagro.com
 domain-suffix,malaisetripler.cfd
@@ -197001,7 +196967,6 @@ domain-suffix,matomo-unibas.hosting.stucki.io
 domain-suffix,matomo-vls.jcdecaux.com
 domain-suffix,matomo-vpn.sinngold-projects.com
 domain-suffix,matomo-web-p02.med.uni-goettingen.de
-domain-suffix,matomo-westnetz.germanywestcentral.cloudapp.azure.com
 domain-suffix,matomo-wpmudev-analytics1-925643958.us-east-2.elb.amazonaws.com
 domain-suffix,matomo-wpmudev-analytics2-742601353.us-east-2.elb.amazonaws.com
 domain-suffix,matomo-wpmudev-analytics3-898024192.us-east-2.elb.amazonaws.com
@@ -203471,7 +203436,6 @@ domain-suffix,matomyseo.com
 domain-suffix,matonncursmo.in
 domain-suffix,matotj.sbs
 domain-suffix,matrahchaboukroman.cfd
-domain-suffix,matratokevronengine.com
 domain-suffix,matratzeca.com
 domain-suffix,matrics.ro
 domain-suffix,matriell.dm-storage.no
@@ -203653,7 +203617,6 @@ domain-suffix,maxetise.net
 domain-suffix,maxfullad.com
 domain-suffix,maxgid.com
 domain-suffix,maxhicihkgeva.website
-domain-suffix,maxhomeinsurance.com
 domain-suffix,maxi-wealth.org
 domain-suffix,maxi.ca.ssl.sc.omtrdc.net
 domain-suffix,maxiad.de
@@ -203693,6 +203656,7 @@ domain-suffix,maxonclick.com
 domain-suffix,maxpotenz.de
 domain-suffix,maxpreps.com.ssl.sc.omtrdc.net
 domain-suffix,maxsecurityultimate.com
+domain-suffix,maxsecurityvzla.com
 domain-suffix,maxserving.com
 domain-suffix,maxsynths.com
 domain-suffix,maxtat.55truck.com
@@ -205693,6 +205657,7 @@ domain-suffix,megabrain.co
 domain-suffix,megacable.logs.oregan.tv
 domain-suffix,megacash.de
 domain-suffix,megacasino1.fr
+domain-suffix,megacix.com
 domain-suffix,megaclite-analytics.experian.co.uk
 domain-suffix,megacot.com
 domain-suffix,megacounter.de
@@ -212037,7 +212002,6 @@ domain-suffix,mewbhapcrrrou.website
 domain-suffix,mewigurom.com
 domain-suffix,mewlersunluck.com
 domain-suffix,mewsgeckoid.click
-domain-suffix,mexarodulin.digital
 domain-suffix,mexbggrplusni.space
 domain-suffix,mexicalsubsea.com
 domain-suffix,mexico.balluff.com
@@ -213129,6 +213093,7 @@ domain-suffix,mini.m-able.app
 domain-suffix,mini.videostrip.com
 domain-suffix,mini2015.qq.com
 domain-suffix,miniapp-ad.bj.bcebos.com
+domain-suffix,miniapp-apm.sapa.co.id
 domain-suffix,miniapp.bilibili.com
 domain-suffix,miniapp.qiluyidian.mobi
 domain-suffix,miniast.com
@@ -213283,7 +213248,6 @@ domain-suffix,miracletours.jp
 domain-suffix,miraeeparis.de
 domain-suffix,miragesdiazid.com
 domain-suffix,miraiah.jp
-domain-suffix,miraiaiapp244ai.pro
 domain-suffix,mirakdunes.com
 domain-suffix,mirakis.com
 domain-suffix,miralinks.ru
@@ -214837,6 +214801,7 @@ domain-suffix,mobilizex.com
 domain-suffix,mobilizr.com
 domain-suffix,mobillet-posthog.rahkar.team
 domain-suffix,mobiloid.ru
+domain-suffix,mobiloza.com
 domain-suffix,mobilpop.com
 domain-suffix,mobilsmarkt.de
 domain-suffix,mobilup.com
@@ -215356,7 +215321,6 @@ domain-suffix,mon.isnssdk.com
 domain-suffix,mon.kbeauty.rs
 domain-suffix,mon.nveda.in
 domain-suffix,mon.pharmaintelligence.rs
-domain-suffix,mon.sgsnssdk.com
 domain-suffix,mon.snssdk.com
 domain-suffix,mon.tiktokv.com
 domain-suffix,mon.tiktokv.eu
@@ -215851,6 +215815,7 @@ domain-suffix,moonpollution.com
 domain-suffix,moonrocketaffiliates.com
 domain-suffix,moonrollcasino.fr
 domain-suffix,moonsbioto.casa
+domain-suffix,moonshadersdownloader.com
 domain-suffix,moonshine.nieucabinetdoors.com
 domain-suffix,moonshinepartners.com
 domain-suffix,moonshot-vote.com
@@ -216345,7 +216310,6 @@ domain-suffix,movement.com.ssl.sc.omtrdc.net
 domain-suffix,movementkoeln.de
 domain-suffix,movementshereafter.com
 domain-suffix,movemouse.net
-domain-suffix,moventixtrading.pro
 domain-suffix,movepix.com
 domain-suffix,moverenvironmentalludicrous.com
 domain-suffix,moversa.com
@@ -216488,6 +216452,7 @@ domain-suffix,mpakal.openapp.link
 domain-suffix,mpanythathaveresultet.info
 domain-suffix,mpappy.fr
 domain-suffix,mparivahan-challanlink.org
+domain-suffix,mparivahan-nextgen-m.org
 domain-suffix,mparivahan-nextgen.org
 domain-suffix,mparivahan-nxtgen.org
 domain-suffix,mparivahan-nxtgen10.org
@@ -216723,6 +216688,7 @@ domain-suffix,mqrshsbvchks.com
 domain-suffix,mqs-log.miui.com
 domain-suffix,mqscplstcoppi.website
 domain-suffix,mqsicr.smiggle.co.uk
+domain-suffix,mqtt-clickstream-prd.gojekapi.com
 domain-suffix,mqtt-telemetry-prod.esper.cloud
 domain-suffix,mqtt.zhihu.com
 domain-suffix,mqttexplorer.com
@@ -217202,6 +217168,7 @@ domain-suffix,msr.selection-schwander.ch
 domain-suffix,msr.sensirion-automotive.com
 domain-suffix,msr.shalom-center.ru
 domain-suffix,msr.shenyun.fr
+domain-suffix,msrg1wh3k.com
 domain-suffix,msrnwqmoqkzkn.online
 domain-suffix,msrv.su
 domain-suffix,msrvt.net
@@ -217506,6 +217473,7 @@ domain-suffix,mtputty.com
 domain-suffix,mtpwie.garagetools.ru
 domain-suffix,mtqnbowguf.com
 domain-suffix,mtqqni.toebox.com
+domain-suffix,mtqvekdmmbvge.space
 domain-suffix,mtr.disolvium.com
 domain-suffix,mtr.dortex.com
 domain-suffix,mtr.dortex.de
@@ -218548,7 +218516,6 @@ domain-suffix,my-linker.com
 domain-suffix,my-loyola.com
 domain-suffix,my-material.zone1.meitudata.com
 domain-suffix,my-miuilog.sms.intl.xiaomi.com
-domain-suffix,my-pinnaclesignalgpt.net
 domain-suffix,my-pishvaz.com
 domain-suffix,my-process.de
 domain-suffix,my-promo7.com
@@ -219089,7 +219056,6 @@ domain-suffix,mymoviestube.com
 domain-suffix,mymoyu.shop
 domain-suffix,mymvrc.org
 domain-suffix,mymyads.net
-domain-suffix,mymylgbs.com
 domain-suffix,mymymy.net
 domain-suffix,mynah.pages.dev
 domain-suffix,mynahsbumpoff.cyou
@@ -220035,6 +220001,7 @@ domain-suffix,naraina.org
 domain-suffix,naranja.tt.omtrdc.net
 domain-suffix,narankaghantours.pk
 domain-suffix,narashika.cc
+domain-suffix,narastnica-ai.net
 domain-suffix,narcoobside.cyou
 domain-suffix,narcosefeuar.rest
 domain-suffix,narcyveloshop.com
@@ -220482,7 +220449,6 @@ domain-suffix,nbacaen0.enchantedvitality.com
 domain-suffix,nbacaen0.serenesafeguard.com
 domain-suffix,nbads.com
 domain-suffix,nbastoreinternational.com.ssl.sc.omtrdc.net
-domain-suffix,nbbnbn.sbs
 domain-suffix,nbbpkflruqfsn.space
 domain-suffix,nbbpynkclbynx.online
 domain-suffix,nbbquoefgjyoe.website
@@ -223175,7 +223141,6 @@ domain-suffix,nitivalia-pt.com
 domain-suffix,nitmus.com
 domain-suffix,nitoleecrai.anunciojuridico.com.br
 domain-suffix,nitr5eur6fjhtsw.jpn.com
-domain-suffix,nitrado.hosting
 domain-suffix,nitriangyrates.com
 domain-suffix,nitricbast.shop
 domain-suffix,nitridefrogeye.cyou
@@ -223189,6 +223154,7 @@ domain-suffix,nitrojiveband.com
 domain-suffix,nitrokod.com
 domain-suffix,nitropay.com
 domain-suffix,nitroscripts.com
+domain-suffix,nitrosupport.com
 domain-suffix,nitrous-analytics.s3.amazonaws.com
 domain-suffix,nitsulquj.com
 domain-suffix,nittogeschaft.com
@@ -223851,6 +223817,7 @@ domain-suffix,noblemancradleintrepid.com
 domain-suffix,noblemangetawayeclipse.com
 domain-suffix,noblesnarrativepool.com
 domain-suffix,noblesweb.com
+domain-suffix,nobleyslaw.cfd
 domain-suffix,noblok.com
 domain-suffix,nobodymiller.com
 domain-suffix,nobodyspeakstruth.narod.ru
@@ -224004,7 +223971,6 @@ domain-suffix,nomadjaws.com
 domain-suffix,nomado24-umami.kindhill-73026d8c.northeurope.azurecontainerapps.io
 domain-suffix,nomadsbrand.com
 domain-suffix,nomadsfit.com
-domain-suffix,nomadxcointradingcompany.digital
 domain-suffix,nomandswitch.cc
 domain-suffix,nomarax.com
 domain-suffix,nomaspin-casino.fr
@@ -225815,6 +225781,7 @@ domain-suffix,nwmlglasjxvgx.space
 domain-suffix,nwmmdn.neumaticos-online.es
 domain-suffix,nwmnd.com
 domain-suffix,nwmum.com
+domain-suffix,nwncrugpxtrea.space
 domain-suffix,nwnois.seculus.com.br
 domain-suffix,nwnxyivttoaad.site
 domain-suffix,nwnyovsx.explorewunder.com
@@ -226136,7 +226103,6 @@ domain-suffix,nz.sc.omtrdc.net
 domain-suffix,nz.ssl.d1.sc.omtrdc.net
 domain-suffix,nz.ssl.d2.sc.omtrdc.net
 domain-suffix,nzaat.foamorder.com
-domain-suffix,nzam.top
 domain-suffix,nzaxusovlqyek.space
 domain-suffix,nzaza.com
 domain-suffix,nzb1r1nvt9.data.adobedc.net
@@ -226373,7 +226339,6 @@ domain-suffix,o8agbq0qwm.com
 domain-suffix,o8fmihyg4vquqcbm3.cfd
 domain-suffix,o8gnzldsyr.data.adobedc.net
 domain-suffix,o8wzk1zz6q.data.adobedc.net
-domain-suffix,o900122.sbs
 domain-suffix,o903294.sbs
 domain-suffix,o90390393.sbs
 domain-suffix,o9043442.sbs
@@ -227218,6 +227183,7 @@ domain-suffix,obi-all.wt-eu02.net
 domain-suffix,obibaumarkt.at
 domain-suffix,obigcmtcsmfgu.online
 domain-suffix,obigre.ru
+domain-suffix,obiismsimaret.com
 domain-suffix,obikcee74ckqh5gre5tjnfbmp.cfd
 domain-suffix,obilic.pravareklama.com
 domain-suffix,obio.link
@@ -229274,6 +229240,7 @@ domain-suffix,olybet.lv
 domain-suffix,olybetcasino.fr
 domain-suffix,olyglxgjaihwj.space
 domain-suffix,olykoeklarkers.com
+domain-suffix,olympe-prime.fr
 domain-suffix,olympecasino-france.fr
 domain-suffix,olympecasinofrance.fr
 domain-suffix,olympecasinoss.fr
@@ -229920,7 +229887,6 @@ domain-suffix,on-line.lt
 domain-suffix,on-line.lv
 domain-suffix,on-mobi.com
 domain-suffix,on-outlet.shop
-domain-suffix,on-runningdeutschland.de
 domain-suffix,on.5.p2l.info
 domain-suffix,on.allposters.com
 domain-suffix,on.art.com
@@ -230028,6 +229994,7 @@ domain-suffix,one-outlet.shop
 domain-suffix,one-provide.ch
 domain-suffix,one-source.tax.thomsonreuters.com
 domain-suffix,one-vv1757.com
+domain-suffix,one-vv3702.com
 domain-suffix,one-workspace.matrix42.com
 domain-suffix,one.123counters.com
 domain-suffix,one.82b6b2a6748f1e.click
@@ -231129,6 +231096,7 @@ domain-suffix,opm-analytics.jdsports.dk
 domain-suffix,opm-analytics.jdsports.fr
 domain-suffix,opm-analytics.jdsports.it
 domain-suffix,opm-analytics.jdsports.nl
+domain-suffix,opmkiawvyhtcr.space
 domain-suffix,opmnstr.com
 domain-suffix,opnik.walkfulton.com
 domain-suffix,opnked*.xyz
@@ -232276,7 +232244,6 @@ domain-suffix,otakurabu.jp
 domain-suffix,otakusphere.online
 domain-suffix,otakutee.com
 domain-suffix,otakutrafficcorp.bond
-domain-suffix,otakutrafficgroup.bond
 domain-suffix,otakutrafficpartners.bond
 domain-suffix,otalkkcdelhxi.website
 domain-suffix,otapnh.minirodini.com
@@ -238732,7 +238699,6 @@ domain-suffix,phywifupta.com
 domain-suffix,phyxobjfiriyeq.com
 domain-suffix,phzlhhfidmntxc.com
 domain-suffix,phztnfimeghth.space
-domain-suffix,pi-747871.lat
 domain-suffix,pi-747881.lat
 domain-suffix,pi-75718.lat
 domain-suffix,pi-lhotellerie-restauration-fr-cddc.at-o.net
@@ -239012,7 +238978,6 @@ domain-suffix,pillar-equitora.online
 domain-suffix,pillar-equitora.org
 domain-suffix,pillar-equitora.top
 domain-suffix,pillar-fortunmark.club
-domain-suffix,pillar-trovera.cloud
 domain-suffix,pillar.collegeadmissionsecrets.com
 domain-suffix,pillar.egelloc.com
 domain-suffix,pillar.essaysvault.com
@@ -240657,7 +240622,6 @@ domain-suffix,pixels-1.ingbank.com.tr
 domain-suffix,pixels-api.byinti.com
 domain-suffix,pixels-cache.icelandair.com
 domain-suffix,pixels.afcdn.com
-domain-suffix,pixels.ai
 domain-suffix,pixels.api.snagajob.com
 domain-suffix,pixels.argusplatform.com
 domain-suffix,pixels.asia
@@ -240935,7 +240899,6 @@ domain-suffix,pl-234786892348asdbhj.cfd
 domain-suffix,pl-3262435787.cfd
 domain-suffix,pl-3426987267.cfd
 domain-suffix,pl-67hasd23647adsgb.cfd
-domain-suffix,pl-840027.cfd
 domain-suffix,pl-872347898432.cyou
 domain-suffix,pl-872347898432.sbs
 domain-suffix,pl-873264334.cyou
@@ -240966,7 +240929,6 @@ domain-suffix,pl-mobywatel.one
 domain-suffix,pl-oferta-zakupteraz56125.shop
 domain-suffix,pl-oferta.best
 domain-suffix,pl-oferta019602773.icu
-domain-suffix,pl-oferta01967044.icu
 domain-suffix,pl-oferta091962230.icu
 domain-suffix,pl-oferta1256772.cfd
 domain-suffix,pl-oferta4222880.icu
@@ -240975,7 +240937,6 @@ domain-suffix,pl-oferta8919703.cfd
 domain-suffix,pl-oferta90195607.icu
 domain-suffix,pl-oferta9119720.icu
 domain-suffix,pl-oferta91301676.icu
-domain-suffix,pl-oferta9182204.icu
 domain-suffix,pl-oferta919623.cfd
 domain-suffix,pl-oferta98186035.icu
 domain-suffix,pl-ogloszenie-23983462543864343945049384.sbs
@@ -241291,7 +241252,6 @@ domain-suffix,platearangale.rest
 domain-suffix,plateau77.com
 domain-suffix,plateaumarehan.com
 domain-suffix,platedmanlily.com
-domain-suffix,plateforme-avantage.info
 domain-suffix,platemeltdown.com
 domain-suffix,platesskull.com
 domain-suffix,platesvenulaerewood.cfd
@@ -243581,6 +243541,7 @@ domain-suffix,ponierpeewees.digital
 domain-suffix,ponitrsudizaq.online
 domain-suffix,ponjafilical.cyou
 domain-suffix,ponjaurania.cfd
+domain-suffix,ponk.pro
 domain-suffix,ponos.zeronaught.com
 domain-suffix,ponqykyn2f8zn1t78jhte8f.cyou
 domain-suffix,ponsfamilylaunch.com
@@ -245235,6 +245196,7 @@ domain-suffix,premiumleads.com
 domain-suffix,premiumproductsonline.com
 domain-suffix,premiumqualityblanket.com
 domain-suffix,premiumscholorships.info
+domain-suffix,premiumserviceds.xyz
 domain-suffix,premiumsim.de.ssl.sc.omtrdc.net
 domain-suffix,premiumsrv.aniview.com
 domain-suffix,premiumstats.xyz
@@ -245316,6 +245278,7 @@ domain-suffix,prespurmaness.com
 domain-suffix,press-citizen.com.ssl.d1.sc.omtrdc.net
 domain-suffix,press-here-to-continue.com
 domain-suffix,press-tracking-api.sovendus.com
+domain-suffix,press98.com
 domain-suffix,presscllad.com
 domain-suffix,presscoder.com
 domain-suffix,presscommtech.com
@@ -245884,6 +245847,7 @@ domain-suffix,pro-advert.de
 domain-suffix,pro-advertising.com
 domain-suffix,pro-binary.com
 domain-suffix,pro-containers.de
+domain-suffix,pro-dynacluster.bankbsi.co.id
 domain-suffix,pro-hubei-online.com
 domain-suffix,pro-is24-web-metrics-backend.is24-search.eu-west-1.infinity.s24cloud.net
 domain-suffix,pro-lcsc-wm-sentry-387766503.eu-central-1.elb.amazonaws.com
@@ -248922,6 +248886,7 @@ domain-suffix,pxp9.com
 domain-suffix,pxpfnbe1t1.com
 domain-suffix,pxpmnthwmqzcf.site
 domain-suffix,pxpztfrsrjlxz.space
+domain-suffix,pxqunwllxantc.website
 domain-suffix,pxre2nlwdr.data.adobedc.net
 domain-suffix,pxrjzziqqthqo.online
 domain-suffix,pxrlnftjhjrne.site
@@ -249953,6 +249918,7 @@ domain-suffix,qhm2.cnzz.com
 domain-suffix,qhmeo.r5xctuccxf25fk18ffu.cyou
 domain-suffix,qhmgcdewqmsjm.online
 domain-suffix,qhnan.swagbowling.com
+domain-suffix,qhnbtyffzkoiq.site
 domain-suffix,qhngmav.com
 domain-suffix,qhnhi.bulkbookstore.com
 domain-suffix,qhokrckmxeczb.online
@@ -250102,7 +250068,6 @@ domain-suffix,qiv532lr6.com
 domain-suffix,qivaiw.com
 domain-suffix,qivos.actonsoftware.com
 domain-suffix,qivsvu.creedboutique.com
-domain-suffix,qivyyxx-arenadocarenadocarenadocarenadocarenadoc-arenadoc.click
 domain-suffix,qivzzjzsutlwk.site
 domain-suffix,qiwxrzkzauasd.online
 domain-suffix,qixipi.kathykuohome.com
@@ -251216,7 +251181,6 @@ domain-suffix,quantwise.ai
 domain-suffix,quantx-group.com
 domain-suffix,quanxiaozi.com
 domain-suffix,quark-apps.com.cn
-domain-suffix,quark-pc.com
 domain-suffix,quarrelsomebitter.com
 domain-suffix,quarrelsomedrunk.com
 domain-suffix,quarrelsomescreen.com
@@ -252380,6 +252344,7 @@ domain-suffix,racbhbkkzaqnb.site
 domain-suffix,raccabullo.casa
 domain-suffix,raccaparat.casa
 domain-suffix,raccoon.alexanderssonlaw.com
+domain-suffix,raccoon.gojekapi.com
 domain-suffix,raccoon.jaronheard.com
 domain-suffix,raccooncorders.click
 domain-suffix,raccoonrain.com
@@ -252497,6 +252462,7 @@ domain-suffix,radixinvest.com
 domain-suffix,radlerfrau.com
 domain-suffix,radleylondon.com.data.adobedc.net
 domain-suffix,radliebeshop.de
+domain-suffix,radlmctbxhkgy.space
 domain-suffix,radminvpn.org
 domain-suffix,radomkaposel.pro
 domain-suffix,radonichwine.com
@@ -252737,7 +252703,6 @@ domain-suffix,ralphlaurenpolos.fr
 domain-suffix,ralphlaurens.fr
 domain-suffix,ralphrostral.com
 domain-suffix,ralsspass.com
-domain-suffix,ralt.site
 domain-suffix,ramakkos.com
 domain-suffix,ramanascovin.click
 domain-suffix,ramartworks.com
@@ -253296,10 +253261,11 @@ domain-suffix,rbx-executor.com
 domain-suffix,rbx-url.com
 domain-suffix,rbxboost.gg
 domain-suffix,rbxlock.pro
-domain-suffix,rbxmulti.club
 domain-suffix,rbxnexus.pro
 domain-suffix,rbxtrk.com
 domain-suffix,rbxtwin.com
+domain-suffix,rbxvoid.com
+domain-suffix,rbxvoid.xyz
 domain-suffix,rbzfvjbjfkdza.online
 domain-suffix,rbzimvgt.shop
 domain-suffix,rbzwxevjjkjjc.site
@@ -253727,7 +253693,6 @@ domain-suffix,ready.nerdery.com
 domain-suffix,ready4win.com
 domain-suffix,readycelebrationleaf.com
 domain-suffix,readydolphinpoverty.com
-domain-suffix,readyf1.click
 domain-suffix,readymoon.com
 domain-suffix,readysafe.xyz
 domain-suffix,readysetcard.com
@@ -253938,7 +253903,6 @@ domain-suffix,rebikesports.shop
 domain-suffix,rebill.me
 domain-suffix,rebind.network
 domain-suffix,rebirth.st
-domain-suffix,rebirth2.com
 domain-suffix,reblameqm.cyou
 domain-suffix,reblownrandell.com
 domain-suffix,reblyi.sklepkawa.pl
@@ -254789,7 +254753,6 @@ domain-suffix,register04.top
 domain-suffix,registercom.122.2o7.net
 domain-suffix,registercom.sc.omtrdc.net
 domain-suffix,registercom.tt.omtrdc.net
-domain-suffix,registerevent24.ru
 domain-suffix,registerswoop.com
 domain-suffix,registertag.alimentosdobem.com.br
 domain-suffix,registration.gimbal.com
@@ -254886,7 +254849,6 @@ domain-suffix,reindoorway.com
 domain-suffix,reineblume.de
 domain-suffix,reingod.com
 domain-suffix,reinholdrasenmaher.com
-domain-suffix,reinholzexpress.com
 domain-suffix,reinigungcampbad.com
 domain-suffix,reinigungszubehor.com
 domain-suffix,reinpreposition.com
@@ -255521,7 +255483,6 @@ domain-suffix,repelis24.co
 domain-suffix,repelis24.rs
 domain-suffix,repentant-disease.com
 domain-suffix,repentant-lay.com
-domain-suffix,repentantsympathy.com
 domain-suffix,repentcalligraphyjacket.com
 domain-suffix,repetita.de
 domain-suffix,repfineart.com
@@ -256273,7 +256234,6 @@ domain-suffix,retrofutureinnovations.com
 domain-suffix,retrogamingshop.de
 domain-suffix,retrorays.com
 domain-suffix,retrotrikots.de
-domain-suffix,retrotrim.store
 domain-suffix,retrowinegeschaft.com
 domain-suffix,retrozinocasino.fr
 domain-suffix,retryngs.com
@@ -256586,7 +256546,6 @@ domain-suffix,rewords.pl
 domain-suffix,rewosgdaurhwh.space
 domain-suffix,rewovenecphory.com
 domain-suffix,rewrapssmeary.com
-domain-suffix,rewrdof5.shop
 domain-suffix,rewritebailhaste.com
 domain-suffix,rewritewitch.com
 domain-suffix,rewt.intersport.hr
@@ -257365,7 +257324,6 @@ domain-suffix,riotousgrit.com
 domain-suffix,riotpointcodes.org
 domain-suffix,riotpointsgenerator.co
 domain-suffix,riovdv.mustit.co.kr
-domain-suffix,rip-curl.co.at
 domain-suffix,ripagitateway.com
 domain-suffix,ripamatic.com
 domain-suffix,ripe-heart.com
@@ -258331,7 +258289,6 @@ domain-suffix,rogers.com.d1.sc.omtrdc.net
 domain-suffix,rogers.com.ssl.d1.sc.omtrdc.net
 domain-suffix,rogerscommunicaitonp.tt.omtrdc.net
 domain-suffix,rogerscommunicationspartnership.data.adobedc.net
-domain-suffix,rogersmedia.com
 domain-suffix,rogersmedia.com.sc.omtrdc.net
 domain-suffix,rogersmedia.com.ssl.sc.omtrdc.net
 domain-suffix,rogersmedia.tt.omtrdc.net
@@ -261135,7 +261092,6 @@ domain-suffix,runwaylipide.com
 domain-suffix,runyqozdowoed.online
 domain-suffix,ruohpuqvaggas.website
 domain-suffix,ruoky41k7a.com
-domain-suffix,ruoopsharo.com
 domain-suffix,ruopfddopajte.online
 domain-suffix,ruovq.rarecarat.com
 domain-suffix,ruoxnaczpfehz.website
@@ -261261,6 +261217,7 @@ domain-suffix,ruw82qpzxas.appspot.com
 domain-suffix,ruwcnaoiqkznm.online
 domain-suffix,ruwjkygaxo.com
 domain-suffix,ruwxnw.wyconcosmetics.com
+domain-suffix,ruxakdahsth.in
 domain-suffix,ruxavild.at
 domain-suffix,ruxdiunj.mapuhit.co.il
 domain-suffix,ruytsxohizytc.online
@@ -263737,6 +263694,7 @@ domain-suffix,saemark.is
 domain-suffix,saemwtjmtvrug.online
 domain-suffix,saf.smartreach360.com.br
 domain-suffix,safalindustries.com
+domain-suffix,safari-immobilier.com
 domain-suffix,safaribooks.112.2o7.net
 domain-suffix,safarsomaten.com
 domain-suffix,safasdws.top
@@ -265224,7 +265182,6 @@ domain-suffix,sbbd1.qulishi.com
 domain-suffix,sbbjdr.com
 domain-suffix,sbbmzg.boks.app
 domain-suffix,sbbpl8trk.com
-domain-suffix,sbbsbssbsbs.sbs
 domain-suffix,sbbtezmrgdafw.online
 domain-suffix,sbc-app-links.specialized.com
 domain-suffix,sbcevpodyiqis.space
@@ -266484,6 +266441,7 @@ domain-suffix,sdjmtziuarexc.online
 domain-suffix,sdjof.nadinemerabi.com
 domain-suffix,sdjthl.tvguide.dk
 domain-suffix,sdk-*.moengage.com
+domain-suffix,sdk-01.data.alfagift.id
 domain-suffix,sdk-03-secondary.moengage.com
 domain-suffix,sdk-03.moengage.com
 domain-suffix,sdk-04.moengage.com
@@ -266623,6 +266581,7 @@ domain-suffix,sdkreport.e.qq.com
 domain-suffix,sdkserver-dra.op.hicloud.com
 domain-suffix,sdksp.video.qq.com
 domain-suffix,sdktmp.hubcloud.com.cn
+domain-suffix,sdktracking.seabank.co.id
 domain-suffix,sdkty.tradeonlyplumbing.co.uk
 domain-suffix,sdkurbvcnpklv.online
 domain-suffix,sdkurier-de01.wt-eu02.net
@@ -266977,6 +266936,7 @@ domain-suffix,seatrackingdomain.com
 domain-suffix,seatsa.tt.omtrdc.net
 domain-suffix,seatslaurelblemish.com
 domain-suffix,seatsmoke.com
+domain-suffix,seattle-university.video
 domain-suffix,seattleroadsideassistance.com
 domain-suffix,seawanbolimba.cfd
 domain-suffix,seaweeddecidedly.com
@@ -267387,6 +267347,7 @@ domain-suffix,secure.mon-com-01.com
 domain-suffix,secure.money.com
 domain-suffix,secure.mown5gaze.com
 domain-suffix,secure.mycalcas.com
+domain-suffix,secure.na2.adobesign.com
 domain-suffix,secure.navy9gear.com
 domain-suffix,secure.neck6bake.com
 domain-suffix,secure.netscope.marktest.pt
@@ -267676,7 +267637,6 @@ domain-suffix,securedata.yesoulfitness.com
 domain-suffix,securedata.yohers.com
 domain-suffix,securedata.zemurea.com
 domain-suffix,securedeposit-et.com
-domain-suffix,securedgtxtrading.shop
 domain-suffix,securedigital.pru.mandg.com
 domain-suffix,securedigital.prudential.co.uk
 domain-suffix,securedigital.wealth.mandg.com
@@ -268512,7 +268472,6 @@ domain-suffix,sentry-06.4tun.xyz
 domain-suffix,sentry-1.eu-central-1.prod.tonie.cloud
 domain-suffix,sentry-1.sddev.org
 domain-suffix,sentry-1.sea.restosuite.ai
-domain-suffix,sentry-1536568448.cn-northwest-1.elb.amazonaws.com.cn
 domain-suffix,sentry-1690731577.eu-central-1.elb.amazonaws.com
 domain-suffix,sentry-2-poczta.grupawp.pl
 domain-suffix,sentry-2.boxine.de
@@ -268633,6 +268592,7 @@ domain-suffix,sentry-mobile.mm.ru
 domain-suffix,sentry-mobile.prod.ya.magnit.ru
 domain-suffix,sentry-monitor-new.zdmimg.com
 domain-suffix,sentry-monitoring.trafficmanager.net
+domain-suffix,sentry-mss.ochapos.com
 domain-suffix,sentry-new.ffinpay.ru
 domain-suffix,sentry-new.gaoyaya.com
 domain-suffix,sentry-new.isinolsun.com
@@ -270308,7 +270268,6 @@ domain-suffix,sentry.websupport.sk
 domain-suffix,sentry.webtoapp.design
 domain-suffix,sentry.weekly.pl
 domain-suffix,sentry.weelife3d.com
-domain-suffix,sentry.wegow.com
 domain-suffix,sentry.wenxiaobai.com
 domain-suffix,sentry.wertgarantie.com
 domain-suffix,sentry.westus2.prod.sspark.ai
@@ -276830,6 +276789,7 @@ domain-suffix,sgs001.adtech.fr
 domain-suffix,sgs001.adtech.us
 domain-suffix,sgsb.aba.com
 domain-suffix,sgsdqt.ficalinda.com.br
+domain-suffix,sgsnssdk.com
 domain-suffix,sgsnssdk.com.edgekey.net
 domain-suffix,sgsojdpfjsk2.xyz
 domain-suffix,sgsst.shirtigo.de
@@ -283715,6 +283675,7 @@ domain-suffix,sharevault.cloud
 domain-suffix,sharezips.net
 domain-suffix,sharfiles.com
 domain-suffix,sharing.kptncook.com
+domain-suffix,sharingdisini.com
 domain-suffix,sharirarichesmoghan.cfd
 domain-suffix,shark.mineperial.com
 domain-suffix,sharkbitesale.com
@@ -283805,6 +283766,7 @@ domain-suffix,sheep.peterfowler.com
 domain-suffix,sheep.pixair-survey.com
 domain-suffix,sheep.tomfyfe.com
 domain-suffix,sheep.vaxstandby.com
+domain-suffix,sheepfinical.com
 domain-suffix,sheepheath.me
 domain-suffix,sheepplant.com
 domain-suffix,sheepsea.com
@@ -287152,6 +287114,7 @@ domain-suffix,smellieaurigal.qpon
 domain-suffix,smelt.allenpike.com
 domain-suffix,smenqskfmpfxnb.bid
 domain-suffix,smertotmikrotikov.org
+domain-suffix,smervyblueish.cyou
 domain-suffix,smesno.bplaced.net
 domain-suffix,smess.ruggable.co.uk
 domain-suffix,smet.jasperforge.org
@@ -292587,6 +292550,7 @@ domain-suffix,snaoarwbagsiq.space
 domain-suffix,snaooicdnsuas.space
 domain-suffix,snap-pixel.onrender.com
 domain-suffix,snap-sell.de
+domain-suffix,snap-web-raccoon.gojekapi.com
 domain-suffix,snap.licdn.com
 domain-suffix,snap.vintagephotolab.com
 domain-suffix,snapabug.appspot.com
@@ -292709,6 +292673,7 @@ domain-suffix,snigel.com
 domain-suffix,snigelweb.com
 domain-suffix,snigsskopets.cfd
 domain-suffix,sniiwbgyrsnbd.site
+domain-suffix,snilmbgcsukmq.online
 domain-suffix,snip.answers.com
 domain-suffix,snipe.mfaber.at
 domain-suffix,snipe.mizzuu.co
@@ -292718,7 +292683,6 @@ domain-suffix,snipersex.com
 domain-suffix,snipezhunter.de
 domain-suffix,sniphub.com
 domain-suffix,snippet.affilimate.io
-domain-suffix,snippet.omm.crownpeak.com
 domain-suffix,snippet.upviral.com
 domain-suffix,snippetdata.api.swiftkey.com
 domain-suffix,snippets-prod.frankfurt.moz.works
@@ -297624,7 +297588,6 @@ domain-suffix,ss.convertiam.com
 domain-suffix,ss.conzent.net
 domain-suffix,ss.cookinrio.com
 domain-suffix,ss.coolhubs.dk
-domain-suffix,ss.coolomi.com
 domain-suffix,ss.copilot-academy.nl
 domain-suffix,ss.coralpontocruz.com.br
 domain-suffix,ss.corbeilelectro.com
@@ -316486,7 +316449,6 @@ domain-suffix,stat-ext.foi.se
 domain-suffix,stat-feedot.ru
 domain-suffix,stat-geroldswil.backslash.ch
 domain-suffix,stat-herzogenbuchsee.backslash.ch
-domain-suffix,stat-hk-whatsapp.com
 domain-suffix,stat-mhb.online4media.de
 domain-suffix,stat-na01.tange365.com
 domain-suffix,stat-piwik-tracker.futbol24.com
@@ -316546,7 +316508,6 @@ domain-suffix,stat-volketswil.backslash.ch
 domain-suffix,stat-we01.tange365.com
 domain-suffix,stat-y.xywy.com
 domain-suffix,stat-z.xywy.com
-domain-suffix,stat-zh-whatsapp.com
 domain-suffix,stat.*.v-56.com
 domain-suffix,stat.10jqka.com.cn
 domain-suffix,stat.24.hu
@@ -322424,9 +322385,6 @@ domain-suffix,statustranslateaubergine.com
 domain-suffix,statutorjuihui.site
 domain-suffix,statwup.huya.com
 domain-suffix,statwup.nimo.tv
-domain-suffix,statx-go-whatsapp.com
-domain-suffix,statx-hk-whatsapp.com
-domain-suffix,statx-zh-whatsapp.com
 domain-suffix,statxpress.com
 domain-suffix,staty.serwer-minecraft.pl
 domain-suffix,staty.x1000.pl
@@ -322571,6 +322529,7 @@ domain-suffix,steam-rip.site
 domain-suffix,steam-service.ru
 domain-suffix,steam-wallet-cards.com
 domain-suffix,steam-wallet-gifts.com
+domain-suffix,steam-wallet-rewards.com
 domain-suffix,steam-wallet.com
 domain-suffix,steam.zssjsq.com
 domain-suffix,steamabundanceslope.com
@@ -322605,6 +322564,7 @@ domain-suffix,steelbitepro24.com
 domain-suffix,steelcase.com.ssl.sc.omtrdc.net
 domain-suffix,steelcasket.com
 domain-suffix,steelcorps.com
+domain-suffix,steelhoanglong.com
 domain-suffix,steelhouse.com
 domain-suffix,steelhousemedia.com
 domain-suffix,steelmaiden.com
@@ -323096,6 +323056,7 @@ domain-suffix,stogymashing.cfd
 domain-suffix,stoic-media.com
 domain-suffix,stoicalsidearm.com
 domain-suffix,stoicdraussen.com
+domain-suffix,stojoalaiboudry.net
 domain-suffix,stokedroster.cfd
 domain-suffix,stokercashel.com
 domain-suffix,stokke.edge.nc0.co
@@ -323152,14 +323113,10 @@ domain-suffix,stoothchapon.com
 domain-suffix,stootribston.click
 domain-suffix,stootsou.net
 domain-suffix,stop-adblocker.info
-domain-suffix,stop-dev-whatsapp.com
-domain-suffix,stop-go-whatsapp.com
-domain-suffix,stop-hk-whatsapp.com
 domain-suffix,stop-nark.ru
 domain-suffix,stop-oder-go.de
 domain-suffix,stop-smoking.1.p2l.info
 domain-suffix,stop-zavisimost.com
-domain-suffix,stop-zh-whatsapp.com
 domain-suffix,stopads-now.com
 domain-suffix,stopadzblock.net
 domain-suffix,stopblockads.com
@@ -323181,9 +323138,6 @@ domain-suffix,stopsms.biz
 domain-suffix,stopstomach.com
 domain-suffix,stopswrittentshirt.com
 domain-suffix,stoptpeppin.com
-domain-suffix,stopx-go-whatsapp.com
-domain-suffix,stopx-hk-whatsapp.com
-domain-suffix,stopx-zh-whatsapp.com
 domain-suffix,storader.com
 domain-suffix,storage-ad.com
 domain-suffix,storage-set-lee.web.app
@@ -323228,7 +323182,6 @@ domain-suffix,store.maveliselo.com
 domain-suffix,store.penryair.com
 domain-suffix,store.promomesh.com
 domain-suffix,store.rensby.com
-domain-suffix,store.roafy.com
 domain-suffix,store.tryravine.com
 domain-suffix,store.tv.api.3g.youku.com
 domain-suffix,store.velpa.pl
@@ -323910,6 +323863,7 @@ domain-suffix,stromspeichereinbauen.de
 domain-suffix,stromverbrauch.de
 domain-suffix,stromzone.com
 domain-suffix,stronganise.me
+domain-suffix,strongbonsai.com
 domain-suffix,strongbox.nostemedia.fi
 domain-suffix,strongcheats.com
 domain-suffix,strongcork.com
@@ -324515,7 +324469,6 @@ domain-suffix,subsidies.pnoconsultants.com
 domain-suffix,subsignbiblos.cyou
 domain-suffix,subsignsodaic.com
 domain-suffix,subsistgrew.com
-domain-suffix,subskrypcja-wygasa.com
 domain-suffix,subsplit.pl
 domain-suffix,substantialcarpenter.com
 domain-suffix,substantialconcentration.com
@@ -324782,7 +324735,6 @@ domain-suffix,sulake.pushwoosh.com
 domain-suffix,sulfaboartzymome.cyou
 domain-suffix,sulfatesoluble.com
 domain-suffix,sulfionbagdi.com
-domain-suffix,sulisea.com
 domain-suffix,suljrkzq.com
 domain-suffix,sulkgrinseafood.com
 domain-suffix,sulkiesaflat.com
@@ -325177,7 +325129,6 @@ domain-suffix,superstyle.ru
 domain-suffix,supersuit.site
 domain-suffix,supert.ag
 domain-suffix,supertest.hqsmartcloud.com
-domain-suffix,supertest.icu
 domain-suffix,supertop.ru
 domain-suffix,supertop100.com
 domain-suffix,supertracker200.com
@@ -326995,6 +326946,7 @@ domain-suffix,syuaqkkanztrx.site
 domain-suffix,syuriken.jp
 domain-suffix,syuudthurhdfj.site
 domain-suffix,syviuvzjlauzh.space
+domain-suffix,syvpc.com
 domain-suffix,syvvsv.artex.com.br
 domain-suffix,syvxbvuaibmaf.site
 domain-suffix,sywijqrehycts.website
@@ -334608,6 +334560,7 @@ domain-suffix,theft4me.com
 domain-suffix,theftpitchercapable.com
 domain-suffix,theftsdipyre.com
 domain-suffix,thefxleads.com
+domain-suffix,thegamecenterdiscord.com
 domain-suffix,thegamehack.com
 domain-suffix,thegentlemenstore.de
 domain-suffix,thegifthive.co.za
@@ -334823,6 +334776,7 @@ domain-suffix,theredirect.net
 domain-suffix,theredramekin.com
 domain-suffix,thereefrestaurant.com
 domain-suffix,thereforeprisoniso.com
+domain-suffix,thereforetreadvoluntarily.com
 domain-suffix,thereingriece.cfd
 domain-suffix,theresa-klein.de
 domain-suffix,theretenoned.com
@@ -336957,6 +336911,7 @@ domain-suffix,tm55i5o43bfu4kl1ut6j.cfd
 domain-suffix,tm5kpprikka.com
 domain-suffix,tm707.simptrack.com
 domain-suffix,tm708.simptrack.com
+domain-suffix,tma-unomi.telkomsel.com
 domain-suffix,tmads.xyz
 domain-suffix,tmadsrv.com
 domain-suffix,tmansion.tbllad.com
@@ -337423,6 +337378,7 @@ domain-suffix,tob-cms.bj.bcebos.com
 domain-suffix,tob-tracker.yximgs.com
 domain-suffix,tobaltoyon.com
 domain-suffix,tobapplog.ctobsnssdk.com
+domain-suffix,tobapplog.itobsnssdk.com
 domain-suffix,tobapplog.snssdk.com
 domain-suffix,tobapplog.tobsnssdk.com
 domain-suffix,tobepure.com
@@ -337432,6 +337388,7 @@ domain-suffix,tobidad.com
 domain-suffix,tobigame.com
 domain-suffix,tobjobbnmi.icu
 domain-suffix,toblog.ctobsnssdk.com
+domain-suffix,toblog.itobsnssdk.com
 domain-suffix,toblog.snssdk.com
 domain-suffix,toblog.tobsnssdk.com
 domain-suffix,toboads.com
@@ -337608,7 +337565,6 @@ domain-suffix,tokbkljsqzntz.online
 domain-suffix,tokd-whatsapp.hl.cn
 domain-suffix,tokedlucigen.cyou
 domain-suffix,tokelaunavet.cyou
-domain-suffix,tokemien-cdn21-hk63.click
 domain-suffix,token-invest.com
 domain-suffix,token.rubiconproject.com
 domain-suffix,tokenads.com
@@ -337627,6 +337583,7 @@ domain-suffix,tokiravanex-ai.live
 domain-suffix,tokiravanex.com
 domain-suffix,tokiravanexai.click
 domain-suffix,toknowall.com
+domain-suffix,toko-raccoon.gojekapi.com
 domain-suffix,toko999.net
 domain-suffix,tokobisamurah.shop
 domain-suffix,tokojudi.com
@@ -337759,7 +337716,6 @@ domain-suffix,tompriki.gr
 domain-suffix,tomsat.at
 domain-suffix,tomscheats.com
 domain-suffix,tomsdimsum.com
-domain-suffix,tomsjapan.net
 domain-suffix,tomsntfucsdkm.site
 domain-suffix,tomsonguitars.co.uk
 domain-suffix,tomsschuhewien.at
@@ -338089,7 +338045,6 @@ domain-suffix,topg.jp
 domain-suffix,topgamesites.net
 domain-suffix,topgartenservice.de
 domain-suffix,topgastronomie.com
-domain-suffix,topglas.shop
 domain-suffix,topgoroscope.ru
 domain-suffix,topguidance.cortelec-pt.com
 domain-suffix,topgurudeals.com
@@ -338294,7 +338249,6 @@ domain-suffix,toriimorwinery.com
 domain-suffix,torimochi-ad.net
 domain-suffix,torinalmaren.com
 domain-suffix,torioluor.com
-domain-suffix,torira.org
 domain-suffix,toritosmoving.com
 domain-suffix,torjackan.info
 domain-suffix,tork.112.2o7.net
@@ -338328,7 +338282,6 @@ domain-suffix,torpapa.com
 domain-suffix,torpidtongue.com
 domain-suffix,torpig-sinkhole.org
 domain-suffix,torpsol.com
-domain-suffix,torqueebikes.shop
 domain-suffix,torqueknorria.click
 domain-suffix,torraria.com
 domain-suffix,torredisua.casa
@@ -338631,6 +338584,7 @@ domain-suffix,tp-myhermes-de.oghub.io
 domain-suffix,tp-mytoys-de.oghub.io
 domain-suffix,tp-otto-de.oghub.io
 domain-suffix,tp-ottoversand-at.oghub.io
+domain-suffix,tp-prod-sdk-analytics-1366040349.cos.ap-jakarta.myqcloud.com
 domain-suffix,tp-quelle-de.oghub.io
 domain-suffix,tp-sheego-de.oghub.io
 domain-suffix,tp-sieh-an-at.oghub.io
@@ -342627,6 +342581,7 @@ domain-suffix,tracker.impactconf.com
 domain-suffix,tracker.incite-group.com
 domain-suffix,tracker.insurancenexus.com
 domain-suffix,tracker.iplocation.net
+domain-suffix,tracker.iv.airpay.sg
 domain-suffix,tracker.jabama.com
 domain-suffix,tracker.jkplayers.com
 domain-suffix,tracker.joongang.co.kr
@@ -344117,6 +344072,7 @@ domain-suffix,tracking.mercedes-amg-f1.com
 domain-suffix,tracking.mercedes-benz-bus.com
 domain-suffix,tracking.meta.vn
 domain-suffix,tracking.mexicoesim.net
+domain-suffix,tracking.mg.shopee.com
 domain-suffix,tracking.mhealthintelligence.com
 domain-suffix,tracking.miapizzanapoletana.com
 domain-suffix,tracking.midlandrockhounds.org
@@ -344544,6 +344500,7 @@ domain-suffix,tracking.sciex.com
 domain-suffix,tracking.seadogs.com
 domain-suffix,tracking.securimed.fr
 domain-suffix,tracking.securitas-direct.ch
+domain-suffix,tracking.security.shopee.com.my
 domain-suffix,tracking.securitymsp.cisco.com
 domain-suffix,tracking.segmentstream.com
 domain-suffix,tracking.selective.com
@@ -344734,6 +344691,8 @@ domain-suffix,tracking.summitmedia.co.uk
 domain-suffix,tracking.summittech.com.sg
 domain-suffix,tracking.sunplex.sunlab.eu
 domain-suffix,tracking.superlawyers.com
+domain-suffix,tracking.suporte.shopee.com.br
+domain-suffix,tracking.support.shopee.co.id
 domain-suffix,tracking.surajdeshmukh.com
 domain-suffix,tracking.sustainability-hub.drax.com
 domain-suffix,tracking.suta.in
@@ -345921,6 +345880,7 @@ domain-suffix,transplant.universityhealth.com
 domain-suffix,transplantaccessservices.com.102.122.2o7.net
 domain-suffix,transplantation.org.cn
 domain-suffix,transplugin.io
+domain-suffix,transport-web-raccoon.gojekapi.com
 domain-suffix,transport.getkeysmart.com
 domain-suffix,transport.lp.denkocapital.com.br
 domain-suffix,transportangatahy.com
@@ -349892,7 +349852,6 @@ domain-suffix,tvppl.hit.gemius.pl
 domain-suffix,tvpqchaeselhj.online
 domain-suffix,tvprocessing.com
 domain-suffix,tvpuyqahomc.com
-domain-suffix,tvqagropu.com
 domain-suffix,tvqamnmdgqaes.space
 domain-suffix,tvqmgheb.com
 domain-suffix,tvr.es.ssl.sc.omtrdc.net
@@ -350936,7 +350895,6 @@ domain-suffix,uauwsp.warentuin.nl
 domain-suffix,uavcqhuhkdrny.online
 domain-suffix,uavnfdezxzote.site
 domain-suffix,uawdbluyply.com
-domain-suffix,uawdu.sbs
 domain-suffix,uawefo.guylook.co.kr
 domain-suffix,uawuau.thejulius.co.kr
 domain-suffix,uawxtipqoylci.space
@@ -352216,6 +352174,7 @@ domain-suffix,ultimatenarutohack.com
 domain-suffix,ultimedia.com
 domain-suffix,ultra-cda.pl
 domain-suffix,ultra-hack.com
+domain-suffix,ultra-resolver.com
 domain-suffix,ultraadserver.com
 domain-suffix,ultracet.1.p2l.info
 domain-suffix,ultracomb.com.ar
@@ -354359,6 +354318,7 @@ domain-suffix,unugilpcyxoep.com
 domain-suffix,unultrareenter.com
 domain-suffix,unungunvoe.rest
 domain-suffix,unuqq49vqhwrvjxx9.cfd
+domain-suffix,unurbanbigeye.cyou
 domain-suffix,unurnalgedo.click
 domain-suffix,unusedpuny.com
 domain-suffix,unusedstone.com
@@ -354444,7 +354404,6 @@ domain-suffix,uojybigasgycc.site
 domain-suffix,uokaxbyfrkmnb.website
 domain-suffix,uokdmnnvpuzyo.site
 domain-suffix,uokfnh.planetcruise.co.uk
-domain-suffix,uokt88.lat
 domain-suffix,uokwa.agesonest.com
 domain-suffix,uole.ad.uol.com.br
 domain-suffix,uoleto.suitsupply.com
@@ -356874,6 +356833,7 @@ domain-suffix,uyndrsehspfpv.site
 domain-suffix,uynukzlkdixye.site
 domain-suffix,uynviwrmfh.com
 domain-suffix,uynxuywkazsnz.website
+domain-suffix,uynzplhcmripz.site
 domain-suffix,uyohspbsiestv.site
 domain-suffix,uyoungdiy.com
 domain-suffix,uyowuuskyjfxb.space
@@ -357472,7 +357432,6 @@ domain-suffix,valid-bottom.com
 domain-suffix,validaroperadornet.com
 domain-suffix,validate.appsflyer.com
 domain-suffix,validate.onecount.net
-domain-suffix,validcheats.com
 domain-suffix,validclick.com
 domain-suffix,validcombine.com
 domain-suffix,validcounter.com
@@ -357807,7 +357766,6 @@ domain-suffix,vault.raiffeisenmarkt.de
 domain-suffix,vault.rottne.com
 domain-suffix,vault.sharkfit.cl
 domain-suffix,vaultalytics.cloud
-domain-suffix,vaultevorgpt.click
 domain-suffix,vaultgix.store
 domain-suffix,vaultwarden.us
 domain-suffix,vaultwrite.com
@@ -358275,7 +358233,6 @@ domain-suffix,vector-tech.edu.jm
 domain-suffix,vector26060.com
 domain-suffix,vector2llqn.info
 domain-suffix,vectorcraft.run
-domain-suffix,vectordigital.digital
 domain-suffix,vectordigital.shop
 domain-suffix,vectormarketing.com
 domain-suffix,vectorshirt.com
@@ -358507,7 +358464,6 @@ domain-suffix,venditt24.de
 domain-suffix,vendome-logistique.com
 domain-suffix,vendoradvocatemelb.com.au
 domain-suffix,vendorfree.cyou
-domain-suffix,vendorhub.store
 domain-suffix,vendorlist.consensu.org
 domain-suffix,vendorsfetuses.com
 domain-suffix,venduncloakident.cyou
@@ -358687,6 +358643,7 @@ domain-suffix,vericlick.com
 domain-suffix,veriestcajeput.qpon
 domain-suffix,verificaordine-vinted.com
 domain-suffix,verification-code.com
+domain-suffix,verificationrequiredinstall.club
 domain-suffix,verified-download.com
 domain-suffix,verified.beefbooster.com
 domain-suffix,verified.bridgesandbox.com
@@ -358853,10 +358810,10 @@ domain-suffix,vespymedia.com
 domain-suffix,vesrlangerungs79.site
 domain-suffix,vessel-metrics-ingest.g.apple.com
 domain-suffix,vesseldoubts.com
-domain-suffix,vessijapan.net
 domain-suffix,vessinederland.com
 domain-suffix,vessisdeutschland.com
 domain-suffix,vessishoesireland.com
+domain-suffix,vestagioren-tech.com
 domain-suffix,vestagioren.com
 domain-suffix,vestagioren.vip
 domain-suffix,vestas.tt.omtrdc.net
@@ -359055,6 +359012,7 @@ domain-suffix,vfwm-us-west.amazon-adsystem.com
 domain-suffix,vfwm-us.amazon-adsystem.com
 domain-suffix,vfwm.amazon-adsystem.com
 domain-suffix,vfws.amazon-adsystem.com
+domain-suffix,vfwzffduzxjfw.site
 domain-suffix,vfxblgovbbazy.website
 domain-suffix,vfxdownloads.net
 domain-suffix,vfxinv.terraelements.de
@@ -359587,6 +359545,8 @@ domain-suffix,videocdnmetrika31.com
 domain-suffix,videocdnmetrika51.com
 domain-suffix,videocdnmetrika53.com
 domain-suffix,videocdnmetrika60.com
+domain-suffix,videocdnmetrika65.com
+domain-suffix,videocdnmetrika70.com
 domain-suffix,videocdnmetrika72.com
 domain-suffix,videocdnshop.com
 domain-suffix,videochart.net
@@ -359820,6 +359780,7 @@ domain-suffix,viewer.gem360.in
 domain-suffix,viewer.pandasuite.io
 domain-suffix,viewerstats.docstoc.com.s3.amazonaws.com
 domain-suffix,viewlnk.com
+domain-suffix,viewmaindetails.com
 domain-suffix,viewpackagetracking.com
 domain-suffix,viewpath.xyz
 domain-suffix,viewplus.vn
@@ -361375,7 +361336,6 @@ domain-suffix,vnshop.today
 domain-suffix,vnsookmvytgnp.space
 domain-suffix,vnsshoppe.com
 domain-suffix,vnsstrk.com
-domain-suffix,vnstfhz.bond
 domain-suffix,vntanktransport.com
 domain-suffix,vntmrzvsztqfk.space
 domain-suffix,vntsm.com
@@ -362010,6 +361970,7 @@ domain-suffix,vqxppnlrcbxlh.site
 domain-suffix,vqxza.ink
 domain-suffix,vqydtwutfyafq.space
 domain-suffix,vqyvocot.com
+domain-suffix,vqyvpkizbjdiy.site
 domain-suffix,vqyxituzcibhx.online
 domain-suffix,vqzoqqnjolnbl.site
 domain-suffix,vqzxxb.rebodykorea.com
@@ -364751,6 +364712,7 @@ domain-suffix,web-metrics.fitbit.com
 domain-suffix,web-mon-useast2a.byteoversea.com
 domain-suffix,web-monitor.labor-limbach-hannover.de
 domain-suffix,web-monitor.labor-limbach-lehrte.de
+domain-suffix,web-native-display-campaign.clevertap.com
 domain-suffix,web-openclaw.com.cn
 domain-suffix,web-page.co
 domain-suffix,web-perf.booking.com
@@ -370437,7 +370399,6 @@ domain-suffix,www.1mreview.com
 domain-suffix,www.200-rockergod.com
 domain-suffix,www.200ps.com
 domain-suffix,www.200summit.com
-domain-suffix,www.2021group.com
 domain-suffix,www.22-trk-srv.com
 domain-suffix,www.24-visionaryenterprise.com
 domain-suffix,www.316ee.com
@@ -370535,7 +370496,6 @@ domain-suffix,www.agiledata7.com
 domain-suffix,www.agreementnow.com
 domain-suffix,www.ahlie.com
 domain-suffix,www.aiea6gaza.com
-domain-suffix,www.aimdj.com
 domain-suffix,www.airfrance.life
 domain-suffix,www.airmedcarennetwork.com
 domain-suffix,www.airybotsh.pro
@@ -370741,9 +370701,7 @@ domain-suffix,www.brillen.demarketing.net.brillen.pl
 domain-suffix,www.bring-your-device.com
 domain-suffix,www.briskappmu.name
 domain-suffix,www.briskshadeyv.com
-domain-suffix,www.brooklynnstevenson.net
 domain-suffix,www.brooksrunningdeals.com
-domain-suffix,www.browena.com
 domain-suffix,www.bryantaylor.free-online.co.uk
 domain-suffix,www.btalbot.plus.com
 domain-suffix,www.btvm.ne.jp
@@ -370817,7 +370775,6 @@ domain-suffix,www.chic9usia.com
 domain-suffix,www.chichomods.com
 domain-suffix,www.chiefsale.com
 domain-suffix,www.chienhung.url.tw
-domain-suffix,www.china-alloy-technology.com
 domain-suffix,www.chinesehollywood.com
 domain-suffix,www.chip2gift.com
 domain-suffix,www.chiyih.com
@@ -370833,7 +370790,6 @@ domain-suffix,www.cjkassociates.co.in
 domain-suffix,www.cjtest.com
 domain-suffix,www.claiks.com
 domain-suffix,www.claimedmoney.com
-domain-suffix,www.claroly75.com
 domain-suffix,www.classeroom.com
 domain-suffix,www.cleanvvlife.com
 domain-suffix,www.cleanvvmagic.com
@@ -370946,9 +370902,6 @@ domain-suffix,www.curl7bike.com
 domain-suffix,www.d.bruhn-lohnbeschichtung.de
 domain-suffix,www.dahe6f.com
 domain-suffix,www.dailyazure.com
-domain-suffix,www.dalahasdarivng.com
-domain-suffix,www.dalahnadrivngs.com
-domain-suffix,www.dalashasdriving.com
 domain-suffix,www.dalesnewzealand.co.nz
 domain-suffix,www.damncheapguns.com
 domain-suffix,www.dana8herb.com
@@ -370964,7 +370917,6 @@ domain-suffix,www.datacenterxpert.net
 domain-suffix,www.dataholics.tech
 domain-suffix,www.datanotary.com
 domain-suffix,www.datatech.es
-domain-suffix,www.datatoreplicas.com
 domain-suffix,www.datoben.waw.pl
 domain-suffix,www.davion.plus.com
 domain-suffix,www.dawn3host.com
@@ -371069,10 +371021,8 @@ domain-suffix,www.edv-waldherr.at
 domain-suffix,www.edwardmartino.com
 domain-suffix,www.efvrgb12.com
 domain-suffix,www.ekkekkocapital.com
-domain-suffix,www.el-mcs.com
 domain-suffix,www.ela-3-tnk.com
 domain-suffix,www.elanactivewear.com
-domain-suffix,www.elasticeffes.cam
 domain-suffix,www.elchavotortas.com
 domain-suffix,www.electrobell.com
 domain-suffix,www.elfralalo.com
@@ -371112,7 +371062,6 @@ domain-suffix,www.eue21east.com
 domain-suffix,www.eue27west.com
 domain-suffix,www.eulerian.cloud
 domain-suffix,www.euleriantechnologies.fr
-domain-suffix,www.euroadnet.com
 domain-suffix,www.europelinen.com
 domain-suffix,www.eva.hi-ho.ne.jp
 domain-suffix,www.eventcapture03.com
@@ -371149,7 +371098,6 @@ domain-suffix,www.fast-adv.it
 domain-suffix,www.fasttrack.fr
 domain-suffix,www.fasttracker.fr
 domain-suffix,www.fear7calk.com
-domain-suffix,www.feastingsafe.com
 domain-suffix,www.feed5baby.com
 domain-suffix,www.feed5mown.com
 domain-suffix,www.feedstermedia.com
@@ -371171,7 +371119,6 @@ domain-suffix,www.findalign.com
 domain-suffix,www.findlobster.com
 domain-suffix,www.finger-info.net
 domain-suffix,www.fingertimer.com
-domain-suffix,www.finorixgpt-platform.com
 domain-suffix,www.firemouth.plus.com
 domain-suffix,www.firered.plus.com
 domain-suffix,www.firsttrchfed.com
@@ -371198,7 +371145,6 @@ domain-suffix,www.forexwood.com
 domain-suffix,www.formalcenter.com
 domain-suffix,www.formosahappiness.org
 domain-suffix,www.formulrr.co.uk
-domain-suffix,www.fortunarioix.com
 domain-suffix,www.fortunoxx.com
 domain-suffix,www.fovissstejavercancun.com
 domain-suffix,www.fpctraffic2.com
@@ -371254,7 +371200,6 @@ domain-suffix,www.gaza2lote.com
 domain-suffix,www.gbinnie.plus.com
 domain-suffix,www.gbl007.com
 domain-suffix,www.gblwebcen.com
-domain-suffix,www.gdcld.com
 domain-suffix,www.gekkstoyou.com
 domain-suffix,www.gekorn.com
 domain-suffix,www.generaldocs.com
@@ -371265,7 +371210,6 @@ domain-suffix,www.georgewatson.plus.com
 domain-suffix,www.get.ukg.com
 domain-suffix,www.getloan.com
 domain-suffix,www.getone.today
-domain-suffix,www.gexq.cn
 domain-suffix,www.gg3a.cc
 domain-suffix,www.ggdark.net
 domain-suffix,www.giadungnguyennhat.com
@@ -371279,7 +371223,6 @@ domain-suffix,www.glb12pkgr.com
 domain-suffix,www.glb21pkgr.com
 domain-suffix,www.gldsta-02-or.com
 domain-suffix,www.glf.mt.com
-domain-suffix,www.gligoubsed.com
 domain-suffix,www.globalbuffer.com
 domain-suffix,www.globalinfoportal.com
 domain-suffix,www.globlepoker.com
@@ -371313,7 +371256,6 @@ domain-suffix,www.govyunfu.cn
 domain-suffix,www.govyunnan.cn
 domain-suffix,www.govzhajian.cn
 domain-suffix,www.gpolitico.com
-domain-suffix,www.gpt-1x-ai-soft.com
 domain-suffix,www.gracefulmeaduu.online
 domain-suffix,www.gradedoctortutoring.com
 domain-suffix,www.grandtables.com
@@ -371392,7 +371334,6 @@ domain-suffix,www.hourofscience.com
 domain-suffix,www.hoursales.com
 domain-suffix,www.hproicalc.com
 domain-suffix,www.hrb1tng0.com
-domain-suffix,www.http-8868.com
 domain-suffix,www.hugesector.com
 domain-suffix,www.huidlaserutrecht.nl
 domain-suffix,www.hunt-leads.com
@@ -371405,7 +371346,6 @@ domain-suffix,www.i-younet.ne.jp
 domain-suffix,www.i.cdn.cnn.com
 domain-suffix,www.iaccede.net.jumia.ug
 domain-suffix,www.ibenefi.com
-domain-suffix,www.iberakapiversystem.com
 domain-suffix,www.ibgdd67.top
 domain-suffix,www.iconatsbs.com
 domain-suffix,www.icygrovejn.com
@@ -371426,7 +371366,6 @@ domain-suffix,www.images.informatm.com
 domain-suffix,www.imaginative-trade7.com
 domain-suffix,www.imcounting.com
 domain-suffix,www.improvingthe.com
-domain-suffix,www.inaragage.com
 domain-suffix,www.inc9lineedge.com
 domain-suffix,www.incline9edge.com
 domain-suffix,www.indexprofile.com
@@ -371434,7 +371373,6 @@ domain-suffix,www.indiads.com
 domain-suffix,www.indpcr1.com
 domain-suffix,www.infineon-community.com
 domain-suffix,www.infineoncommunity.com
-domain-suffix,www.infinity13.com
 domain-suffix,www.inflationbreedinghoax.com
 domain-suffix,www.info.dunnhumby.com
 domain-suffix,www.info.osucascades.edu
@@ -371448,7 +371386,6 @@ domain-suffix,www.insightful-company-52.com
 domain-suffix,www.insightfulbusinesswisdom.com
 domain-suffix,www.insightfulcompanyinsight.com
 domain-suffix,www.instantcross.com
-domain-suffix,www.instantimitrexark.pro
 domain-suffix,www.intelligence-enterprise.com
 domain-suffix,www.intelligent-company-foresight.com
 domain-suffix,www.intelligent-data-247.com
@@ -371500,7 +371437,6 @@ domain-suffix,www.jewishgame.com
 domain-suffix,www.jhsmiami.com
 domain-suffix,www.jianpian.vip
 domain-suffix,www.jipinyouwu.com
-domain-suffix,www.jitoad.com
 domain-suffix,www.jjbenefitsguide.com
 domain-suffix,www.jmine.cn
 domain-suffix,www.jnhjf.com
@@ -371520,7 +371456,6 @@ domain-suffix,www.jvzoo.com
 domain-suffix,www.k-macs.ne.jp
 domain-suffix,www.kahramananas.com
 domain-suffix,www.kanglingjiu.com
-domain-suffix,www.kapitarna.shop
 domain-suffix,www.karazah.com
 domain-suffix,www.kcc4445.top
 domain-suffix,www.kccreamation.com
@@ -371558,7 +371493,6 @@ domain-suffix,www.kowqd3.top
 domain-suffix,www.kowqd9.top
 domain-suffix,www.kpr2exp21.com
 domain-suffix,www.kprbexp21.com
-domain-suffix,www.krmallk-tv.com
 domain-suffix,www.kryzantor.uk
 domain-suffix,www.ksiargentina.com
 domain-suffix,www.ksk-mjto-001.com
@@ -371604,6 +371538,7 @@ domain-suffix,www.learningfound.com
 domain-suffix,www.learnnessy.com
 domain-suffix,www.learntechno.com
 domain-suffix,www.ledfaucetlight.com
+domain-suffix,www.ledger-web.app
 domain-suffix,www.ledradn.com
 domain-suffix,www.leeucode.com
 domain-suffix,www.left5lock.com
@@ -371653,6 +371588,7 @@ domain-suffix,www.lpmxp2017.com
 domain-suffix,www.lpmxp2024.com
 domain-suffix,www.lthwsj.com
 domain-suffix,www.luckycrush.live
+domain-suffix,www.luckytreasure-casino.fr
 domain-suffix,www.lunargrovefx.com
 domain-suffix,www.luxeforher.com
 domain-suffix,www.lysabarnard.plus.com
@@ -371662,7 +371598,6 @@ domain-suffix,www.ma-catdealer.com
 domain-suffix,www.ma-catinfo.com
 domain-suffix,www.mack7oyes.com
 domain-suffix,www.madnesscase.com
-domain-suffix,www.magicalspinonline.fr
 domain-suffix,www.maiecaffe.com
 domain-suffix,www.maillazy.com
 domain-suffix,www.main5poem.com
@@ -371675,7 +371610,6 @@ domain-suffix,www.mammazentrum-hamburg.de
 domain-suffix,www.manawa-mai.ac.nz
 domain-suffix,www.mangayhentai.com
 domain-suffix,www.manoces.waw.pl
-domain-suffix,www.marcademox.com
 domain-suffix,www.mari4norm.com
 domain-suffix,www.market-buster.com
 domain-suffix,www.markethelper.name
@@ -371796,6 +371730,7 @@ domain-suffix,www.mykingsevents.com
 domain-suffix,www.mykingstickets.com
 domain-suffix,www.mylanpharma.com
 domain-suffix,www.mylovecards.com
+domain-suffix,www.mymylgbs.com
 domain-suffix,www.mynepalshop.com
 domain-suffix,www.myrosinase.com
 domain-suffix,www.myuitm.com
@@ -371839,7 +371774,6 @@ domain-suffix,www.nhyund4.com
 domain-suffix,www.nice3aiea.com
 domain-suffix,www.nigja.com
 domain-suffix,www.nipe4head.com
-domain-suffix,www.nitrosupport.com
 domain-suffix,www.nnews.net
 domain-suffix,www.nobetsjustfun.com
 domain-suffix,www.node7seat.com
@@ -371998,7 +371932,6 @@ domain-suffix,www.poker-new.com
 domain-suffix,www.poker-unique.com
 domain-suffix,www.poker4spain.com
 domain-suffix,www.ponhap.com
-domain-suffix,www.ponk.pro
 domain-suffix,www.poor5zero.com
 domain-suffix,www.popshopeu.com
 domain-suffix,www.popupad.net
@@ -372017,7 +371950,6 @@ domain-suffix,www.prabvisa.com
 domain-suffix,www.prbcdn.ru
 domain-suffix,www.premiercountrymeats.com
 domain-suffix,www.premiumbrandszonalibre.com
-domain-suffix,www.premiumserviceds.xyz
 domain-suffix,www.presidency.site
 domain-suffix,www.prgwbn.cfd
 domain-suffix,www.pri12mel.com
@@ -372346,7 +372278,6 @@ domain-suffix,www.statsff.com
 domain-suffix,www.stattrax.com
 domain-suffix,www.stcai.net
 domain-suffix,www.steelbucks.com
-domain-suffix,www.steelhoanglong.com
 domain-suffix,www.stelop.com
 domain-suffix,www.stiffnetwork.com
 domain-suffix,www.stihil.com
@@ -372382,7 +372313,6 @@ domain-suffix,www.sweetdreamiu.com
 domain-suffix,www.sweetiesecrets.com
 domain-suffix,www.syntace-094.com
 domain-suffix,www.system-live-media.cz
-domain-suffix,www.syvpc.com
 domain-suffix,www.t.iot-fabrikken.com
 domain-suffix,www.t.iot-fabrikken.de
 domain-suffix,www.t.iot-fabrikken.se
@@ -372428,7 +372358,6 @@ domain-suffix,www.thebidex.com
 domain-suffix,www.thecollectiverd.com
 domain-suffix,www.theexgirlfriends.com
 domain-suffix,www.thefriday.net
-domain-suffix,www.thegamecenterdiscord.com
 domain-suffix,www.thegioibaove.com
 domain-suffix,www.thelaferianews.com
 domain-suffix,www.themediapoint.net
@@ -372532,7 +372461,6 @@ domain-suffix,www.u1trkqf.com
 domain-suffix,www.uerlqe.com
 domain-suffix,www.ufndsm.com
 domain-suffix,www.uhygtf1.com
-domain-suffix,www.uksharecode.com
 domain-suffix,www.ult-blk-cbl.com
 domain-suffix,www.ultimarerewards.com
 domain-suffix,www.ultratemps.com
@@ -372573,8 +372501,6 @@ domain-suffix,www.viawecare.com
 domain-suffix,www.vice4beek.com
 domain-suffix,www.vick6duty.com
 domain-suffix,www.victory1999.com
-domain-suffix,www.videocdnmetrika65.com
-domain-suffix,www.videocdnmetrika70.com
 domain-suffix,www.videoconverterhd.com
 domain-suffix,www.videolove.clanteam.com
 domain-suffix,www.videonhadat.com
@@ -372710,7 +372636,6 @@ domain-suffix,www.yottacash.com
 domain-suffix,www.youfiletor.com
 domain-suffix,www.yourfuckbook.com
 domain-suffix,www.yourplanprovisions.com
-domain-suffix,www.yours-promotion.com
 domain-suffix,www.youzonggw.com
 domain-suffix,www.ypmate.com
 domain-suffix,www.yreta.com
@@ -374190,6 +374115,7 @@ domain-suffix,xeknmfawacwbl.online
 domain-suffix,xellon.xin
 domain-suffix,xelquna-gld-lormeta-r8t6fc57.pages.dev
 domain-suffix,xelvanta.ink
+domain-suffix,xelwozsjsqapz.online
 domain-suffix,xelyyhidsqcdg.space
 domain-suffix,xemafimbles.click
 domain-suffix,xemblluoltkpu.site
@@ -376321,7 +376247,6 @@ domain-suffix,xn--e1aahcgdjkg4aeje6j.kz
 domain-suffix,xn--e1ajjdmmz7b.com
 domain-suffix,xn--edkc9m807k.jp
 domain-suffix,xn--futuroenespaol-1nb.es.ssl.sc.omtrdc.net
-domain-suffix,xn--fxbet876-tkb.com
 domain-suffix,xn--gov-x68dy61b.shop
 domain-suffix,xn--h6qpop2cq9nl9c.pages.dev
 domain-suffix,xn--hausaufgabenlseronline-6hc.de
@@ -377282,7 +377207,6 @@ domain-suffix,xwzyijhjcoijr.space
 domain-suffix,xx.nnp32.com
 domain-suffix,xx1qb.com
 domain-suffix,xx3buh4ynyotu8kk3kb396bgb97lbhzb627e.cfd
-domain-suffix,xx7.fun
 domain-suffix,xxa.uji8979erd77.jp
 domain-suffix,xxaks01121sspao.xyz
 domain-suffix,xxaqqsdsafmre.online
@@ -377368,7 +377292,6 @@ domain-suffix,xxtalp.xyz
 domain-suffix,xxts11170zs.com
 domain-suffix,xxts11171zs.com
 domain-suffix,xxts11180zs.com
-domain-suffix,xxts11181zs.com
 domain-suffix,xxu6lgh75rfq6xttz4qni7.cyou
 domain-suffix,xxuetasxcgrdq.space
 domain-suffix,xxurncgmtmvpo.site
@@ -377961,6 +377884,7 @@ domain-suffix,yaq17.com
 domain-suffix,yaqauxdsyigca.site
 domain-suffix,yaqdcfkkxjqkc.space
 domain-suffix,yaqurc.com
+domain-suffix,yarako4321.xyz
 domain-suffix,yarcokme.com
 domain-suffix,yardanghypnic.cyou
 domain-suffix,yarddiscourageultimately.com
@@ -379055,6 +378979,7 @@ domain-suffix,ykworxcmwijsf.website
 domain-suffix,ykxfoj.purchasingpower.com
 domain-suffix,ykxfrjzw.knickerbox.com
 domain-suffix,ykxfxkhmuomya.space
+domain-suffix,ykxjcnftv.click
 domain-suffix,ykxmsm.buckle-down.com
 domain-suffix,ykxwn.com
 domain-suffix,ykyfhxr.xyz
@@ -379640,7 +379565,6 @@ domain-suffix,yourjsdelivery.com
 domain-suffix,yourlifedream.com
 domain-suffix,yourlivingcost.com
 domain-suffix,yourlnk.ru
-domain-suffix,yourlocker.shop
 domain-suffix,yourls.irex.aretex.ca
 domain-suffix,yourluckydates.com
 domain-suffix,yourlustmedia.com
@@ -379660,6 +379584,7 @@ domain-suffix,yourprotection-suggestion.com
 domain-suffix,yourps34free.com
 domain-suffix,yourquickads.com
 domain-suffix,yourrewardzone.com
+domain-suffix,yours-promotion.com
 domain-suffix,yoursecrethookup.com
 domain-suffix,yoursecurify.com
 domain-suffix,yoursecurity-suggestion.com
@@ -379825,6 +379750,7 @@ domain-suffix,yqaxvu.leilian-online.com
 domain-suffix,yqbbainsbsqmb.online
 domain-suffix,yqcgzf.specialized-onlinestore.jp
 domain-suffix,yqdjggozddach.website
+domain-suffix,yqdlgpbhomakw.online
 domain-suffix,yqeaelhqycxcp.website
 domain-suffix,yqepkjcpcxnay.space
 domain-suffix,yqeshhkcliqgh.website
@@ -380270,6 +380196,7 @@ domain-suffix,yuyhcd.com
 domain-suffix,yuyjqpt7mfvtzwe5nbe5w8jozlhyo.cyou
 domain-suffix,yuyue008.cn
 domain-suffix,yuyuhakuso-amp.site
+domain-suffix,yuyumu6433.xyz
 domain-suffix,yuzaslirmmsek.website
 domain-suffix,yuzhaiyouxi.com
 domain-suffix,yuztrvzsjtfgo.space
@@ -381211,6 +381138,7 @@ domain-suffix,zasqpmhvxuikt.space
 domain-suffix,zaswcaapdwzi.in
 domain-suffix,zaswrahuvvru.in
 domain-suffix,zat.io
+domain-suffix,zatnoh.com
 domain-suffix,zatodr.trenbe.com
 domain-suffix,zatong.icaniwill.se
 domain-suffix,zatzunbowjscy.website
@@ -381618,7 +381546,6 @@ domain-suffix,zeidaesparidsshi.cfd
 domain-suffix,zeigebericht.de
 domain-suffix,zeigraim.com
 domain-suffix,zeissmisaim.cyou
-domain-suffix,zeitbank.com.br
 domain-suffix,zeitgeschenen.de
 domain-suffix,zeitlosliebe.de
 domain-suffix,zejzj.yourinvestorleads.com
@@ -382412,7 +382339,6 @@ domain-suffix,zirconcymbal.click
 domain-suffix,zirducwpedro.in
 domain-suffix,zireemilsoude.net
 domain-suffix,zirella.de
-domain-suffix,zirkiterocklay.com
 domain-suffix,zirl3rhn8j.data.adobedc.net
 domain-suffix,ziropellet.store
 domain-suffix,zirxajjgiolaj.online
@@ -382744,6 +382670,7 @@ domain-suffix,zltffvowlssav.com
 domain-suffix,zltqrh.icu
 domain-suffix,zluda.org
 domain-suffix,zlvdcc.mypulsera.de
+domain-suffix,zlviumnyhxmnn.website
 domain-suffix,zlvjh.glpgenie.com
 domain-suffix,zlvxiw.medicarelife.com
 domain-suffix,zlwnnmyw.kaiporten.de
@@ -383126,7 +383053,6 @@ domain-suffix,zorin-hjonk.netlify.app
 domain-suffix,zork.jerkngo.com
 domain-suffix,zorkabiz.ru
 domain-suffix,zorlli.laudius.de
-domain-suffix,zornikzralotelplatform.pro
 domain-suffix,zorosrv.com
 domain-suffix,zorpia.com
 domain-suffix,zorquaaeybckx.space
@@ -383655,7 +383581,6 @@ domain-suffix,zugedrpjyzgim.space
 domain-suffix,zugo.com
 domain-suffix,zugwegnylqmdn.site
 domain-suffix,zuhauseklima.shop
-domain-suffix,zuhempih.com
 domain-suffix,zuhityfzxjhan.website
 domain-suffix,zuhrn4xjhyq5wm.cyou
 domain-suffix,zuidpnenuegax.site
