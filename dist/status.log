@@ -1,6 +1,6 @@
-更新时间: 2026-12-31 12:35:56
-总计条目: 387112
+更新时间: 2026-12-31 23:54:12
+总计条目: 234857
 ------------------------------
-成功: https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt (234034 条)
+成功: https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt (234287 条)
 成功: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt (1020 条)
-成功: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt (242395 条)
+失败: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt (错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt)
