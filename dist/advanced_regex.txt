@@ -1,7 +1,7 @@
 ! Title: AdRules List
 ! Homepage: https://github.com/Whitisnotme/AdRules
-! Update: 2027-01-01 12:51:38(GMT+8)
-! Total count: 387606
+! Update: 2027-01-02 00:15:38(GMT+8)
+! Total count: 387592
 ! ------------------------------------------------------------
 
 /^.+stat\.kugou\.com/
